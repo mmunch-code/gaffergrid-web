@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en" data-store="https://apps.apple.com/app/gaffergrid-film-set-planner/id6824168173">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Cable voltage drop on 230 V, for gaffers · GafferGrid</title>
+<meta name="description" content="Why long, thin cables cost you volts, how to work out the drop, and how far you can run each cable at full load.">
+<meta name="apple-itunes-app" content="app-id=6824168173">
+<link rel="canonical" href="https://gaffergrid.com/guides/cables-and-voltage-drop/">
+<link rel="alternate" hreflang="en-GB" href="https://gaffergrid.com/guides/cables-and-voltage-drop/">
+<link rel="alternate" hreflang="da" href="https://gaffergrid.com/da/guides/kabler-og-spaendingsfald/">
+<link rel="alternate" hreflang="x-default" href="https://gaffergrid.com/guides/cables-and-voltage-drop/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GafferGrid">
+<meta property="og:url" content="https://gaffergrid.com/guides/cables-and-voltage-drop/">
+<meta property="og:title" content="Cable voltage drop on 230 V, for gaffers · GafferGrid">
+<meta property="og:description" content="Why long, thin cables cost you volts, how to work out the drop, and how far you can run each cable at full load.">
+<meta property="og:image" content="https://gaffergrid.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="da_DK">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fbfbfc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0d0f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="/assets/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script>try{var s=localStorage.getItem("gg-site-theme");if(s==="dark"||s==="light")document.documentElement.dataset.theme=s}catch(e){}</script>
+<link rel="preload" href="/assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/kampagne.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="GafferGrid"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25.235 4.18A15 15 0 1 0 30.644 12.75H17.25V15.25H28.477A12.5 12.5 0 1 1 23.696 6.15ZM22.464 7.726A10.5 10.5 0 1 0 26.473 16.75H17.25V19.25H23.31A8 8 0 1 1 20.925 9.696Z" fill="currentColor"/></svg><span class="gg-word">Gaffer<span>Grid</span></span></a>
+  <nav class="tnav" aria-label="Sections"><a href="/#how">How it works</a><a href="/#founding">Pricing</a><a href="/#faq">FAQ</a></nav>
+  <a class="tbtn lang" href="/da/guides/kabler-og-spaendingsfald/" hreflang="da" lang="da" title="Dansk" aria-label="Dansk">DA</a>
+  <a class="tbtn solid" href="https://apps.apple.com/app/gaffergrid-film-set-planner/id6824168173?pt=126958435&ct=web-guide-cables&mt=12" rel="noopener" data-ct="web-guide-cables">Mac App Store</a>
+</div></header>
+<main id="main" class="wrap doc guide">
+  <p class="meta"><a href="/guides/">Guides</a> · <time datetime="2026-11-24">24 November 2026</time></p>
+  <h1>A gaffer's guide to cables and voltage drop on 230 V</h1>
+  <p class="lead">Why long, thin cables cost you volts, how to work out the drop, and how far you can run each cable at full load.</p>
+
+  <nav class="toc" aria-label="Contents"><b>In this guide</b><ol><li><a href="#why">Why voltage drops</a></li><li><a href="#how">How to work it out</a></li><li><a href="#limit">How much is too much</a></li><li><a href="#table">How far each cable reaches</a></li><li><a href="#site">On the day</a></li></ol></nav>
+  <h2 id="why">1. Why voltage drops</h2>
+  <p>A cable has resistance, so some of the voltage is lost along the way. The longer and thinner the cable, and the more current through it, the more you lose. Too little voltage at the lamp, and LEDs and HMIs can flicker, dim or cut out. It’s like the pressure at the end of a very long garden hose.</p>
+  <h2 id="how">2. How to work it out</h2>
+  <p>For copper cable at working temperature, the resistivity is about 0.0225 Ω·mm²/m. The current goes out and back, so a single-phase run counts the length twice.</p>
+  <div class="calc"><p><b>Single-phase 230 V:</b> drop % = 2 × length × amps × 0.0225 ÷ mm² ÷ 230 × 100</p><p><b>Three-phase 400 V</b> (balanced load): drop % = length × amps × 0.0225 ÷ mm² ÷ 230 × 100</p></div>
+  <p>Example: a 2 kW tungsten (8.7 A) at the end of 40 m of 2.5 mm² cable: 2 × 40 × 8.7 × 0.0225 ÷ 2.5 ÷ 230 × 100 ≈ <b>2.7%</b>. Fine on mains. Double the lamp, and you double the drop.</p>
+  <p>Count the whole run from the outlet to the lamp, extensions included. Three 10 m cables are one 30 m cable.</p>
+  <h2 id="limit">3. How much is too much</h2>
+  <p>GafferGrid warns when the drop from the outlet to the lamp is more than <b>3% on mains</b> or <b>5% on a generator</b>. Those are conservative planning figures, in line with the guidance values in IEC 60364-5-52 (annex G). The cable’s rating and the local rules come first.</p>
+  <h2 id="table">4. How far each cable reaches at full load</h2>
+  <p>With the cross-section that’s typical for each connector on H07RN-F rubber cable, loaded to the full rating of the connector:</p>
+  <div class="tw"><table class="t"><thead><tr><th>Cable</th><th>mm²</th><th>3% (mains)</th><th>5% (generator)</th></tr></thead><tbody>
+    <tr><td>Single-phase 16 A</td><td>2.5</td><td>24 m</td><td>40 m</td></tr>
+    <tr><td>Single-phase 32 A</td><td>6</td><td>28 m</td><td>47 m</td></tr>
+    <tr><td>Three-phase 16 A</td><td>2.5</td><td>47 m</td><td>79 m</td></tr>
+    <tr><td>Three-phase 32 A</td><td>6</td><td>57 m</td><td>95 m</td></tr>
+    <tr><td>Three-phase 63 A</td><td>16</td><td>77 m</td><td>129 m</td></tr>
+    <tr><td>Three-phase 125 A</td><td>35</td><td>85 m</td><td>143 m</td></tr></tbody></table></div>
+  <p>At half the load, a cable reaches twice as far. That’s why a 25 m single-phase 16 A run is fine for a 600 W LED but not for a full 16 A of tungsten on mains.</p>
+  <h2 id="site">5. On the day</h2>
+  <ul>
+    <li><b>Uncoil cables fully.</b> A coiled cable can’t get rid of its heat and can get dangerously hot when a lot of current flows.</li>
+    <li><b>Go thicker on long runs</b>, or move the distro closer, rather than adding extension after extension.</li>
+    <li><b>Run cables along the walls</b> and through doors, not across walkways, and mat or ramp them where people walk.</li>
+    <li><b>Check the connectors.</b> A warm plug is a sign of a bad contact or too much load.</li>
+  </ul>
+  <aside class="app" aria-label="GafferGrid"><h2>See the drop on every cable</h2><p>In GafferGrid, Run cables lays each cable from the outlet around the furniture to the lamp. Every cable gets its length and its voltage drop, and if a run is over the limit, you get a suggestion: a thicker cable or a shorter way. The lengths go straight into the gear list, rounded up to what hire companies stock.</p><div class="store-cta"><a class="store simple" href="https://apps.apple.com/app/gaffergrid-film-set-planner/id6824168173?pt=126958435&ct=web-guide-cables&mt=12" rel="noopener" data-ct="web-guide-cables" aria-label="Download on the Mac App Store"><span class="store-app"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="ggk13" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="31" y2="31"><stop offset="0" stop-color="#fbfbfc"/><stop offset=".38" stop-color="#c9ccd1"/><stop offset=".5" stop-color="#f2f3f5"/><stop offset=".72" stop-color="#a9adb3"/><stop offset="1" stop-color="#e6e8eb"/></linearGradient></defs><path d="M25.235 4.18A15 15 0 1 0 30.644 12.75H17.25V15.25H28.477A12.5 12.5 0 1 1 23.696 6.15ZM22.464 7.726A10.5 10.5 0 1 0 26.473 16.75H17.25V19.25H23.31A8 8 0 1 1 20.925 9.696Z" fill="url(#ggk13)"/></svg></span><span class="store-t"><b>Mac App Store</b></span></a></div><p class="fine" style="margin-top:12px">Try every tool for free · No account, works offline</p></aside>
+  <div class="card warn"><p>GafferGrid is a planning tool, not an approval. A qualified person (gaffer or electrician) must approve the distribution on site under local regulations. Work on fixed installations and distribution boards must be done by an authorised electrician.</p></div>
+  <section class="related"><h2>Read next</h2><ul class="lp-links"><li><a href="/guides/power-calculator/"><b>Film set power calculator: amps, phases and the 80% rule</b><small>Watts to amps on 230 V, what common lamps draw, how many fit on a circuit, three phases and generators, with the numbers.</small></a></li><li><a href="/guides/power-on-location/"><b>How to plan power for a location: phases and the 80% rule</b><small>Count every lamp at what it draws from the wall, keep each circuit and phase under 80%, and spread the load before you leave the office.</small></a></li></ul></section>
+</main>
+<script src="/assets/kampagne.js" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"A gaffer's guide to cables and voltage drop on 230 V","description":"Why long, thin cables cost you volts, how to work out the drop, and how far you can run each cable at full load.","inLanguage":"en-GB","datePublished":"2026-11-24","dateModified":"2026-11-24","mainEntityOfPage":"https://gaffergrid.com/guides/cables-and-voltage-drop/","url":"https://gaffergrid.com/guides/cables-and-voltage-drop/","image":"https://gaffergrid.com/assets/press/gaffergrid-en-04-power-1440.jpg","author":{"@type":"Organization","name":"DeepInkCode","url":"https://gaffergrid.com/","email":"hello@gaffergrid.com","logo":"https://gaffergrid.com/assets/icon-512.png"},"publisher":{"@type":"Organization","name":"DeepInkCode","url":"https://gaffergrid.com/","email":"hello@gaffergrid.com","logo":"https://gaffergrid.com/assets/icon-512.png"}}
+</script>
+<footer class="foot"><div class="wrap">
+  <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25.235 4.18A15 15 0 1 0 30.644 12.75H17.25V15.25H28.477A12.5 12.5 0 1 1 23.696 6.15ZM22.464 7.726A10.5 10.5 0 1 0 26.473 16.75H17.25V19.25H23.31A8 8 0 1 1 20.925 9.696Z" fill="currentColor"/></svg><span class="gg-word">Gaffer<span>Grid</span></span></a>
+  <span>© 2026 DeepInkCode</span>
+  <button class="tbtn icon" type="button" data-theme-toggle aria-label="Dark or light" title="Dark or light"><svg class="theme-moon" viewBox="0 0 20 20"><path d="M16 12.5 A6.5 6.5 0 1 1 7.5 4 A5.2 5.2 0 0 0 16 12.5 Z"/></svg><svg class="theme-sun" viewBox="0 0 20 20"><circle cx="10" cy="10" r="3.4"/><path d="M10 2.5 V4.3 M10 15.7 V17.5 M2.5 10 H4.3 M15.7 10 H17.5 M4.7 4.7 L6 6 M14 14 L15.3 15.3 M4.7 15.3 L6 14 M14 6 L15.3 4.7"/></svg></button>
+  <nav aria-label="Footer"><a href="/guides/">Guides</a><a href="/press/">Press</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="mailto:hello@gaffergrid.com">hello@gaffergrid.com</a><a href="/da/guides/kabler-og-spaendingsfald/" hreflang="da" lang="da">Dansk</a></nav>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

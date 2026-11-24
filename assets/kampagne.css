@@ -1,0 +1,107 @@
+/* Kampagnesiderne (24. nov, site/kampagne): /gaffers/, /dop/, /press/ og guides. Samme tokens som site.css, overskrifter i Geist
+   som på forsiden, App Store-knappen som forsidens pille. Ingen baggrundsgitter, ingen åbning: siderne skal loade hurtigt fra et opslag. */
+.lp { padding-top: 104px; }
+@media (min-width: 720px) { .lp { padding-top: 132px; } }
+.lp h1, .lp h2, .doc.guide h1 { font-family: "Geist", var(--display); font-weight: 600; letter-spacing: -.035em; line-height: 1.06; }
+.lp h1 { font-size: clamp(36px, 6.2vw, 56px); margin: 0 0 18px; max-width: 14ch; }
+.lp h2 { font-size: clamp(26px, 3.6vw, 36px); margin: 0 0 12px; }
+.lp .eyebrow { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px; color: var(--t3); font: 500 13.5px "Geist", var(--body); letter-spacing: .02em; }
+.lp .eyebrow i { width: 7px; height: 7px; border-radius: 50%; background: var(--light); box-shadow: 0 0 10px var(--light); }
+.lp .lead { font-size: clamp(17px, 2vw, 19px); color: var(--t2); margin: 0 0 26px; max-width: 34em; }
+.lp p { color: var(--t2); }
+.lp b, .lp strong { color: var(--t1); font-weight: 600; }
+.lp a:not(.store):not(.btn) { color: var(--t1); text-decoration: underline; text-decoration-color: var(--hair2); text-underline-offset: 3px; }
+.lp a:not(.store):not(.btn):hover { text-decoration-color: currentColor; }
+.lp-note { margin: 14px 0 0; color: var(--t3); font-size: 13.5px; }
+
+/* Billederne: appens App Store-billeder (assets/press), runde hjørner og en hårstreg */
+.shot { margin: 0; }
+.shot img { display: block; width: 100%; height: auto; border-radius: 14px; box-shadow: var(--sh-shot); background: #0c0d0f; }
+.shot figcaption { margin-top: 10px; color: var(--t3); font-size: 13px; }
+.lp-hero { display: grid; gap: 36px; align-items: center; }
+.lp-hero .shot { margin-top: 8px; }
+@media (min-width: 980px) { .lp-hero { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; } .lp-hero .shot { margin-top: 0; } }
+
+/* Rækkerne: tekst og billede side om side på desktop, under hinanden på telefon */
+.rows { display: grid; gap: 72px; margin-top: 88px; }
+.row { display: grid; gap: 22px; align-items: center; }
+.row .k { margin: 0 0 10px; color: var(--t3); font: 600 12.5px "Geist", var(--body); letter-spacing: .18em; text-transform: uppercase; }
+.row ul { margin: 14px 0 0; padding-left: 18px; color: var(--t2); } .row li { margin: 6px 0; }
+@media (min-width: 900px) { .row { grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 56px; } .row.flip > :first-child { order: 2; } }
+
+.lp-band { margin-top: 88px; padding: 28px 24px; border-radius: 18px; background: var(--g1); border: 1px solid var(--hair); }
+.lp-band h2 { font-size: clamp(22px, 3vw, 28px); }
+.lp-band .fine, .lp .fine { color: var(--t3); font-size: 13px; }
+.lp-links { display: grid; gap: 10px; margin: 18px 0 0; padding: 0; list-style: none; }
+.lp-links a { display: block; padding: 14px 16px; border-radius: 12px; border: 1px solid var(--hair2); text-decoration: none !important; }
+.lp-links a:hover { background: var(--g3); }
+.lp-links small { display: block; color: var(--t3); font-size: 13px; margin-top: 2px; }
+@media (min-width: 720px) { .lp-links.three { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.lp-end { margin-top: 96px; text-align: center; display: grid; justify-items: center; }
+.lp-end p { margin: 0 0 22px; }
+
+/* App Store-knappen (som forsidens .store.simple i launch.css) */
+.store-cta { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; }
+.store.simple { display: inline-flex; align-items: center; gap: 12px; height: 50px; padding: 0 20px 0 6px; border-radius: 999px;
+  background: var(--hi); color: var(--hi-fg); border: 1px solid transparent; text-decoration: none; transition: background .16s var(--ease), transform .16s var(--ease); }
+.store.simple:hover { background: color-mix(in srgb, var(--hi) 86%, var(--t3)); }
+.store.simple:active { transform: translateY(1px); }
+.store-app { width: 38px; height: 38px; border-radius: 50%; background: radial-gradient(circle at 30% 25%, #2a2c31, #0b0c0e 70%); display: grid; place-items: center; flex: none; box-shadow: 0 0 0 1px rgba(255, 255, 255, .12) inset; }
+.store-app svg { width: 24px; height: 24px; }
+.store.simple b { font: 600 16px/1 var(--body); letter-spacing: -.01em; white-space: nowrap; }
+.store-touch { color: var(--t2); font-size: 15px; text-decoration: underline; text-decoration-color: var(--hair2); text-underline-offset: 4px; }
+
+/* Press: faktaark som en tabel, der bliver til en liste på telefon; billederne i et gitter */
+.facts { width: 100%; border-collapse: collapse; margin: 14px 0 0; font-size: 15px; }
+.facts th, .facts td { text-align: left; vertical-align: top; padding: 12px 0; border-top: 1px solid var(--hair); }
+.facts th { width: 34%; color: var(--t3); font-weight: 500; padding-right: 16px; }
+.facts td { color: var(--t1); }
+@media (max-width: 560px) { .facts th, .facts td { display: block; width: auto; padding: 0; border: 0; } .facts th { padding-top: 14px; border-top: 1px solid var(--hair); } .facts td { padding: 4px 0 12px; } }
+.grid-shots { display: grid; gap: 22px; margin-top: 18px; }
+@media (min-width: 720px) { .grid-shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.grid-shots figcaption a { margin-right: 12px; }
+.logos { display: flex; flex-wrap: wrap; gap: 16px; margin-top: 16px; }
+.logos figure { margin: 0; display: grid; gap: 8px; justify-items: start; font-size: 13px; color: var(--t3); }
+.logos .tile { width: 112px; height: 112px; border-radius: 16px; display: grid; place-items: center; border: 1px solid var(--hair2); }
+.logos .tile.dark { background: #0c0d0f; } .logos .tile.light { background: #fbfbfc; }
+.logos .tile img { width: 64px; height: 64px; } .logos .tile img.icon { width: 96px; height: 96px; border-radius: 22px; }
+
+/* Guides: læsetekst (site.css .doc) med tal-eksempler i kort og et lille regnestykke */
+.doc.guide { max-width: 740px; }
+.doc.guide h1 { font-size: clamp(32px, 5.4vw, 46px); }
+.doc.guide h2 { font-family: "Geist", var(--display); }
+.doc .calc { margin: 18px 0; padding: 16px 18px; border-radius: 12px; background: var(--g1); border: 1px solid var(--hair); font-variant-numeric: tabular-nums; }
+.doc .calc p { margin: 4px 0; }
+.doc table.t { width: 100%; border-collapse: collapse; margin: 14px 0; font-size: 14.5px; font-variant-numeric: tabular-nums; }
+.doc table.t th, .doc table.t td { text-align: left; padding: 9px 10px 9px 0; border-bottom: 1px solid var(--hair); color: var(--t2); }
+.doc table.t th { color: var(--t1); font-weight: 600; }
+.doc .tw { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.doc .warn { border-left: 3px solid var(--warn); }
+.doc .app { margin: 36px 0 8px; padding: 20px; border-radius: 16px; background: var(--g1); border: 1px solid var(--hair); }
+.doc .app h2 { margin-top: 0; padding-top: 0; border-top: 0; }
+.doc .app .store-cta { margin-top: 14px; }
+.doc .app a.store { text-decoration: none; color: var(--hi-fg); }
+.doc .shot { margin: 22px 0; }
+.doc .toc { margin: 20px 0 0; padding: 14px 18px; border-radius: 12px; border: 1px solid var(--hair); }
+.doc .toc ol { margin: 6px 0 0; padding-left: 20px; } .doc .toc li { margin: 4px 0; }
+.doc .related { margin-top: 40px; }
+/* Teksten i App Store-knappen arver knappens farve (ellers tager .lp b / .doc b den) */
+.lp .store.simple b, .doc .store.simple b { color: inherit; }
+
+/* Lysdiagrammet i guiden "How to draw a lighting diagram" (24. nov, site/seo-demo): tegnet som SVG i sidens farver, mørk og lys */
+.diagram { margin: 24px 0; padding: 14px; border-radius: 14px; border: 1px solid var(--hair); background: var(--g1); }
+.diagram svg { display: block; width: 100%; height: auto; color: var(--t1); font-family: var(--body); }
+.diagram figcaption { margin-top: 8px; color: var(--t3); font-size: 13px; }
+.diagram .room { fill: none; stroke: currentColor; stroke-width: 2.5; }
+.diagram .win { stroke: var(--g1); stroke-width: 5; } .diagram .win + text { fill: var(--t3); }
+.diagram .gap { stroke: var(--g1); stroke-width: 5; } .diagram .door { fill: none; stroke: var(--t3); stroke-width: 1; stroke-dasharray: 3 3; }
+.diagram .scale, .diagram .fov, .diagram .eye, .diagram .dist { fill: none; stroke: var(--t3); stroke-width: 1; }
+.diagram .fov { stroke-dasharray: 4 4; } .diagram .dist { stroke: var(--light); stroke-dasharray: 2 3; }
+.diagram .beam { fill: var(--light); }
+.diagram .lamp, .diagram .cam, .diagram .bounce { fill: var(--g1); stroke: currentColor; stroke-width: 1.5; }
+.diagram .bounce { fill: currentColor; opacity: .6; }
+.diagram .flag { stroke: currentColor; stroke-width: 4; stroke-linecap: round; }
+.diagram .prac { fill: var(--light); stroke: currentColor; stroke-width: 1; }
+.diagram .sub { fill: var(--g1); stroke: currentColor; stroke-width: 2; } .diagram .int { fill: none; stroke: var(--t3); stroke-width: 1.5; }
+.diagram .sock { fill: currentColor; } .diagram .cable { fill: none; stroke: var(--t3); stroke-width: 1.5; stroke-dasharray: 6 4; }
+.diagram .lbl { fill: currentColor; font-size: 12px; font-weight: 500; } .diagram .lbl.dim { fill: var(--t3); font-weight: 400; } .diagram .lbl.acc { fill: var(--t1); font-weight: 650; }

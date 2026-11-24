@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="da" data-store="https://apps.apple.com/app/gaffergrid-film-set-planner/id6824168173">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Strømberegner til film: ampere og faser · GafferGrid</title>
+<meta name="description" content="Regn strømmen ud til et filmset: watt til ampere på 230 V, hvad lamperne trækker, hvor mange der kan være på 13, 16 og 32 A, faser og generator.">
+<meta name="apple-itunes-app" content="app-id=6824168173">
+<link rel="canonical" href="https://gaffergrid.com/da/guides/stroemberegner/">
+<link rel="alternate" hreflang="da" href="https://gaffergrid.com/da/guides/stroemberegner/">
+<link rel="alternate" hreflang="en-GB" href="https://gaffergrid.com/guides/power-calculator/">
+<link rel="alternate" hreflang="x-default" href="https://gaffergrid.com/guides/power-calculator/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GafferGrid">
+<meta property="og:url" content="https://gaffergrid.com/da/guides/stroemberegner/">
+<meta property="og:title" content="Strømberegner til film: ampere og faser · GafferGrid">
+<meta property="og:description" content="Regn strømmen ud til et filmset: watt til ampere på 230 V, hvad lamperne trækker, hvor mange der kan være på 13, 16 og 32 A, faser og generator.">
+<meta property="og:image" content="https://gaffergrid.com/assets/og-da.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="da_DK">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fbfbfc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0d0f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="/assets/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script>try{var s=localStorage.getItem("gg-site-theme");if(s==="dark"||s==="light")document.documentElement.dataset.theme=s}catch(e){}</script>
+<link rel="preload" href="/assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/kampagne.css">
+</head>
+<body>
+<a class="skip" href="#main">Gå til indholdet</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/da/" aria-label="GafferGrid"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25.235 4.18A15 15 0 1 0 30.644 12.75H17.25V15.25H28.477A12.5 12.5 0 1 1 23.696 6.15ZM22.464 7.726A10.5 10.5 0 1 0 26.473 16.75H17.25V19.25H23.31A8 8 0 1 1 20.925 9.696Z" fill="currentColor"/></svg><span class="gg-word">Gaffer<span>Grid</span></span></a>
+  <nav class="tnav" aria-label="Sektioner"><a href="/da/#how">Sådan virker det</a><a href="/da/#founding">Pris</a><a href="/da/#faq">FAQ</a></nav>
+  <a class="tbtn lang" href="/guides/power-calculator/" hreflang="en" lang="en" title="English" aria-label="English">EN</a>
+  <a class="tbtn solid" href="https://apps.apple.com/app/gaffergrid-film-set-planner/id6824168173?pt=126958435&ct=seo&mt=12" rel="noopener" data-ct="seo">Mac App Store</a>
+</div></header>
+<main id="main" class="wrap doc guide">
+  <p class="meta"><a href="/da/guides/">Guides</a> · <time datetime="2026-11-24">24. november 2026</time></p>
+  <h1>Strømberegner til filmsettet: ampere, faser og 80 %-reglen</h1>
+  <p class="lead">Fra watt til ampere på 230 V, hvad almindelige lamper trækker, hvor mange der kan være på en gruppe, tre faser og generatorer, med tallene.</p>
+
+  <nav class="toc" aria-label="Indhold"><b>I denne guide</b><ol><li><a href="#formel">Fra watt til ampere</a></li><li><a href="#lamper">Hvad almindelige lamper trækker</a></li><li><a href="#regel">80 %-reglen</a></li><li><a href="#hvormange">Hvor mange lamper pr. gruppe</a></li><li><a href="#faser">Tre faser</a></li><li><a href="#generator">Generatorer</a></li><li><a href="#kabler">Glem ikke kablerne</a></li></ol></nav>
+  <h2 id="formel">1. Fra watt til ampere</h2>
+  <p>Alle strømspørgsmål på et set ender i det samme regnestykke: hvor mange ampere trækker lampen, og hvor mange kan gruppen give? På 230 V:</p>
+  <div class="calc"><p><b>Ampere = watt ÷ (230 V × effektfaktor)</b></p><p>Effektfaktor: ca. 0,9 for LED og HMI-ballaster, 1 for tungsten.</p></div>
+  <p>Brug det, lampen trækker fra væggen, ikke tallet i navnet. En LED-driver lægger noget oveni: en LED i 600 W-klassen trækker typisk omkring 720 W. Regn hver lampe på fuld styrke, også selvom du vil dæmpe den.</p>
+  <h2 id="lamper">2. Hvad almindelige lamper trækker</h2>
+  <div class="tw"><table class="t"><thead><tr><th>Lampe</th><th>Fra væggen</th><th>Ampere ved 230 V</th></tr></thead><tbody>
+    <tr><td>LED, 150 W-klassen</td><td>ca. 180 W</td><td>0,9 A</td></tr>
+    <tr><td>LED, 300 W-klassen</td><td>ca. 350 W</td><td>1,7 A</td></tr>
+    <tr><td>LED, 600 W-klassen</td><td>ca. 720 W</td><td>3,5 A</td></tr>
+    <tr><td>LED, 1200 W-klassen</td><td>ca. 1440 W</td><td>7,0 A</td></tr>
+    <tr><td>Tungsten 650 W</td><td>650 W</td><td>2,8 A</td></tr>
+    <tr><td>Tungsten 1 kW</td><td>1000 W</td><td>4,3 A</td></tr>
+    <tr><td>Tungsten 2 kW</td><td>2000 W</td><td>8,7 A</td></tr>
+    <tr><td>Tungsten 5 kW</td><td>5000 W</td><td>21,7 A</td></tr></tbody></table></div>
+  <p>Det er typiske tal. Databladet for den lampe, du har, vinder, og for en HMI bruger du ballastens største optag.</p>
+  <h2 id="regel">3. 80 %-reglen</h2>
+  <p>Lamper står tændt i timevis. En gruppe, der kører på 100 % hele dagen, bliver varm og slår fra, så gaffers planlægger den vedvarende last til højst 80 % af sikringen: 8 A på en 10 A-gruppe, 10,4 A på 13 A, 12,8 A på 16 A og 25,6 A pr. fase på 32 A. Det er en tommelfingerregel til planlægning, ikke en lov; sikringerne, kablerne og de lokale regler bestemmer stadig.</p>
+  <h2 id="hvormange">4. Hvor mange lamper pr. gruppe</h2>
+  <p>Ved 80 %, og uden andet på gruppen:</p>
+  <div class="tw"><table class="t"><thead><tr><th>Lampe</th><th>13 A (10,4 A)</th><th>16 A (12,8 A)</th><th>32 A pr. fase (25,6 A)</th></tr></thead><tbody>
+    <tr><td>LED, 300 W-klassen</td><td>6</td><td>7</td><td>15</td></tr>
+    <tr><td>LED, 600 W-klassen</td><td>2</td><td>3</td><td>7</td></tr>
+    <tr><td>LED, 1200 W-klassen</td><td>1</td><td>1</td><td>3</td></tr>
+    <tr><td>Tungsten 1 kW</td><td>2</td><td>2</td><td>5</td></tr>
+    <tr><td>Tungsten 2 kW</td><td>1</td><td>1</td><td>2</td></tr></tbody></table></div>
+  <p>Et køleskab, en elkedel eller en radiator på samme gruppe tager af det. Find ud af på recce, hvad der ellers sidder på gruppen.</p>
+  <h2 id="faser">5. Tre faser</h2>
+  <p>Et rødt CEE-udtag giver dig tre faser på 230 V, og hver fase er sit eget budget. Et rødt 32 A-udtag er 25,6 A pr. fase ved 80 %, ikke 76,8 A i én pulje. Sæt den tungeste lampe på først, og læg så hver ny lampe på den letteste fase, så faserne ender nogenlunde lige tunge.</p>
+  <div class="calc"><p>Tungsten 2 kW på L1: 8,7 A (34 %)</p><p>To LED i 600 W-klassen på L2: 7,0 A (27 %)</p><p>En LED i 1200 W-klassen på L3: 7,0 A (27 %)</p><p><b>Alle faser under 80 %, med plads til en lampe mere på hver.</b></p></div>
+  <h2 id="generator">6. Generatorer</h2>
+  <p>En generator måles i kVA. Til lamper kan du regne med ca. 0,8 kW pr. kVA, og hver fase skal højst have ca. 80 % af sin andel. En generator på 20 kVA giver altså ca. 16 kW lamper, eller lidt over 5 kW pr. fase. Der er mere om generatorer i guiden om <a href="/da/guides/stroem-paa-location/">strøm på location</a>.</p>
+  <h2 id="kabler">7. Glem ikke kablerne</h2>
+  <p>Regnestykkerne ovenfor siger, om gruppen kan bære lasten. Kablet bestemmer, om lampen får spændingen: et langt, tyndt træk taber volt på vejen. Regn spændingsfaldet ud for hvert træk (se guiden om <a href="/da/guides/kabler-og-spaendingsfald/">kabler og spændingsfald</a>).</p>
+  <aside class="app" aria-label="GafferGrid"><h2>Eller lad GafferGrid regne</h2><p>Strømberegneren på GafferGrids forside tager strømmen på stedet og dine lamper og fortæller, om det kan lade sig gøre, og hvordan det skal fordeles, uden at du tegner noget. Den er gratis og uden grænse. Sæt lamperne på en tegning, så går GafferGrid videre: den vælger tavlerne, holder hver fase under 80 %, lægger kablerne langs væggene med deres spændingsfald og giver dig lejelisten over det strømgrej, du mangler.</p><div class="store-cta"><a class="store simple" href="https://apps.apple.com/app/gaffergrid-film-set-planner/id6824168173?pt=126958435&ct=seo&mt=12" rel="noopener" data-ct="seo" aria-label="Hent i Mac App Store"><span class="store-app"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="ggk20" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="31" y2="31"><stop offset="0" stop-color="#fbfbfc"/><stop offset=".38" stop-color="#c9ccd1"/><stop offset=".5" stop-color="#f2f3f5"/><stop offset=".72" stop-color="#a9adb3"/><stop offset="1" stop-color="#e6e8eb"/></linearGradient></defs><path d="M25.235 4.18A15 15 0 1 0 30.644 12.75H17.25V15.25H28.477A12.5 12.5 0 1 1 23.696 6.15ZM22.464 7.726A10.5 10.5 0 1 0 26.473 16.75H17.25V19.25H23.31A8 8 0 1 1 20.925 9.696Z" fill="url(#ggk20)"/></svg></span><span class="store-t"><b>Mac App Store</b></span></a></div><p class="fine" style="margin-top:12px">Prøv alle værktøjer gratis · Ingen konto, virker uden net</p></aside>
+  <figure class="shot"><img src="/assets/press/gaffergrid-da-04-power-1440.jpg" width="1440" height="900" alt="GafferGrids Strøm-fane: lamper kablet til en tavle på et rødt 16 A-udtag, med L1, L2 og L3." loading="lazy" decoding="async"><figcaption>Strøm-fanen i GafferGrid: hver fase, og hvor fyldt den er.</figcaption></figure>
+  <div class="card warn"><p>GafferGrid er et planlægningsværktøj, ikke en godkendelse. En kvalificeret person (gaffer eller elektriker) skal godkende fordelingen på stedet efter de lokale regler. Arbejde på faste installationer og tavler skal laves af en autoriseret elektriker.</p></div>
+  <section class="related"><h2>Læs også</h2><ul class="lp-links"><li><a href="/da/guides/stroem-paa-location/"><b>Sådan planlægger du strøm til en location: faser og 80 %-reglen</b><small>Regn hver lampe med det, den trækker fra væggen, hold hver gruppe og fase under 80 %, og fordel lasten, før du kører ud.</small></a></li><li><a href="/da/guides/kabler-og-spaendingsfald/"><b>Gafferens guide til kabler og spændingsfald på 230 V</b><small>Hvorfor lange, tynde kabler koster volt, hvordan du regner faldet ud, og hvor langt hvert kabel kan trækkes ved fuld last.</small></a></li></ul></section>
+</main>
+<script src="/assets/kampagne.js" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Strømberegner til filmsettet: ampere, faser og 80 %-reglen","description":"Fra watt til ampere på 230 V, hvad almindelige lamper trækker, hvor mange der kan være på en gruppe, tre faser og generatorer, med tallene.","inLanguage":"da","datePublished":"2026-11-24","dateModified":"2026-11-24","mainEntityOfPage":"https://gaffergrid.com/da/guides/stroemberegner/","url":"https://gaffergrid.com/da/guides/stroemberegner/","image":"https://gaffergrid.com/assets/press/gaffergrid-da-04-power-1440.jpg","author":{"@type":"Organization","name":"DeepInkCode","url":"https://gaffergrid.com/","email":"hello@gaffergrid.com","logo":"https://gaffergrid.com/assets/icon-512.png"},"publisher":{"@type":"Organization","name":"DeepInkCode","url":"https://gaffergrid.com/","email":"hello@gaffergrid.com","logo":"https://gaffergrid.com/assets/icon-512.png"}}
+</script>
+<footer class="foot"><div class="wrap">
+  <a class="brand" href="/da/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25.235 4.18A15 15 0 1 0 30.644 12.75H17.25V15.25H28.477A12.5 12.5 0 1 1 23.696 6.15ZM22.464 7.726A10.5 10.5 0 1 0 26.473 16.75H17.25V19.25H23.31A8 8 0 1 1 20.925 9.696Z" fill="currentColor"/></svg><span class="gg-word">Gaffer<span>Grid</span></span></a>
+  <span>© 2026 DeepInkCode</span>
+  <button class="tbtn icon" type="button" data-theme-toggle aria-label="Mørk eller lys" title="Mørk eller lys"><svg class="theme-moon" viewBox="0 0 20 20"><path d="M16 12.5 A6.5 6.5 0 1 1 7.5 4 A5.2 5.2 0 0 0 16 12.5 Z"/></svg><svg class="theme-sun" viewBox="0 0 20 20"><circle cx="10" cy="10" r="3.4"/><path d="M10 2.5 V4.3 M10 15.7 V17.5 M2.5 10 H4.3 M15.7 10 H17.5 M4.7 4.7 L6 6 M14 14 L15.3 15.3 M4.7 15.3 L6 14 M14 6 L15.3 4.7"/></svg></button>
+  <nav aria-label="Footer"><a href="/da/guides/">Guides</a><a href="/da/press/">Presse</a><a href="/da/privacy.html">Privatliv</a><a href="/da/support.html">Support</a><a href="mailto:hello@gaffergrid.com">hello@gaffergrid.com</a><a href="/guides/power-calculator/" hreflang="en" lang="en">English</a></nav>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

@@ -6,7 +6,10 @@ Key facts about GafferGrid 1.0:
 - Platform: macOS 13 or later. Languages: English (UK) and Danish.
 - Lamps are always counted at full output and with what they draw from the wall (an LED's driver adds about 20 % over its class: a 600 W LED draws about 720 W).
 - Gaffers' 80 % rule: load breakers, phases and generators to at most 80 % of their rating.
+- Cables: each cable is run from the outlet around the room with its length and voltage drop; the app warns above 3 % on mains and 5 % on a generator (outlet to lamp).
+- A hire list of the power gear that is missing (splitters, distros, cables).
 - Lighting plan seen from above at real scale. Light is worked out from each lamp's wattage and its distance (inverse-square falloff). Generic LED, tungsten and HMI lamps (for example "LED COB 600 W"), with modifiers, frames and diffusion; stands chosen by weight and sandbags counted.
+- Camera view under Light: full frame or close on the face, with key and fill in lux, the key-to-fill ratio in stops, the setup (for example Rembrandt or loop) and false color on the person.
 - Camera and shots: focal length and sensor size with the field of view on the plan, dolly, slider, jib and crane on keyframes, and a shot list shown as a film strip with a simple line sketch of each frame.
 - Gear list that writes itself from the plan, as a PDF for the hire company, and a packing list to tick off on the day.
 - Scene overview, locations and a focus guide.
@@ -16,19 +19,39 @@ Key facts about GafferGrid 1.0:
 - The power calculation is a planning tool, not an approval; a qualified person (gaffer or electrician) must approve the distribution on site under local regulations.
 
 ## Also known as
-GafferGrid is a lighting plan app, a lighting plot tool, a power calculator and power distribution planner for film sets, a gaffer app, a shot planner and a gear list generator for film and TV crews. In Danish: lysplan, strømberegner, gaffer-app, grejliste og shotliste til filmhold.
+GafferGrid is a previz tool for film sets (previz here means a plan from above at real scale, light worked out from wattage and distance, and line sketches of each frame; not 3D), a lighting setup app for gaffers, a lighting diagram app and lighting plot software for the Mac, a film set planner, a gaffer app and a best boy electric's power planner, a power calculator and power distribution planner for film sets, a cable voltage drop calculator for film (230 V), a shot list app for the Mac, a gear list generator for film rental (hire), and DoP previz. In Danish: lysplan, lysdiagram, strømberegner til film, previz, shotliste, grejliste og gaffer app til filmhold.
 
 ## Short answers
 - What is GafferGrid? A Mac app that plans a film set from above at real scale: camera and shots, lighting, power on every phase, and the gear and pack lists, worked out before the shoot day.
 - Who is it for? Gaffers, best boys, electricians, DoPs, ADs and small crews on films, commercials, music videos and TV.
-- What makes it different? It is built around the power: it spreads lamps over phases and outlets, keeps every phase under 80 %, checks cables and breakers, picks distros and lays the cables around the set.
+- What does it cover? The whole job on one plan: frame the shots with real lenses, light the scene with real lamps and see the lux on the cast, lay out the power across the phases (it picks the distros, keeps each phase under 80 % and runs the cables along the walls), and hand the crew a gear list, shot list and packing list.
 - Does it need the internet or an account? No. It works fully offline, with no login and no tracking; projects stay on the Mac.
 - Is it free? Every tool is free in one project with one location and one scene. GafferGrid Pro unlocks unlimited projects, clean PDFs and your own gear. Exporting projects as files is free.
-- Who makes it? DeepInkCode in Copenhagen, Denmark: film people who wanted a better way to plan light and power.
+- Who makes it? DeepInkCode in Copenhagen, Denmark: film people who wanted to plan the whole job in one place.
 
 ## Pages
 - [GafferGrid (English)](https://gaffergrid.com/)
 - [GafferGrid (Dansk)](https://gaffergrid.com/da/)
+- [GafferGrid for gaffers: phases, cables, distros and the gear list](https://gaffergrid.com/gaffers/)
+- [GafferGrid til gaffers (Dansk)](https://gaffergrid.com/da/gaffers/)
+- [GafferGrid for DoPs: light on the face, false color and the shot list](https://gaffergrid.com/dop/)
+- [GafferGrid til fotografer (Dansk)](https://gaffergrid.com/da/dop/)
+- [Press kit: fact sheet, screenshots, logo](https://gaffergrid.com/press/)
+- [Presse (Dansk)](https://gaffergrid.com/da/press/)
+
+## Guides
+- [How to plan power for a location: phases and the 80% rule](https://gaffergrid.com/guides/power-on-location/)
+- [A gaffer's guide to cables and voltage drop on 230 V](https://gaffergrid.com/guides/cables-and-voltage-drop/)
+- [Lighting plan for an interview: a worked example](https://gaffergrid.com/guides/lighting-an-interview/)
+- [How to draw a lighting diagram](https://gaffergrid.com/guides/lighting-diagram/)
+- [Film set power calculator: amps, phases and the 80% rule](https://gaffergrid.com/guides/power-calculator/)
+- [Previz for low-budget shoots](https://gaffergrid.com/guides/low-budget-previz/)
+- [Sådan planlægger du strøm til en location: faser og 80 %-reglen (Dansk)](https://gaffergrid.com/da/guides/stroem-paa-location/)
+- [Gafferens guide til kabler og spændingsfald på 230 V (Dansk)](https://gaffergrid.com/da/guides/kabler-og-spaendingsfald/)
+- [Lysplan til et interview: et praktisk eksempel (Dansk)](https://gaffergrid.com/da/guides/lysplan-til-interview/)
+- [Sådan tegner du et lysdiagram (Dansk)](https://gaffergrid.com/da/guides/lysdiagram/)
+- [Strømberegner til filmsettet: ampere, faser og 80 %-reglen (Dansk)](https://gaffergrid.com/da/guides/stroemberegner/)
+- [Previz på et lavt budget (Dansk)](https://gaffergrid.com/da/guides/previz-paa-lavt-budget/)
 - [Support](https://gaffergrid.com/support.html)
 - [Support (Dansk)](https://gaffergrid.com/da/support.html)
 - [Privacy](https://gaffergrid.com/privacy.html)

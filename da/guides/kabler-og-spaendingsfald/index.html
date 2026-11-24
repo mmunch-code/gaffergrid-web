@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="da" data-store="https://apps.apple.com/app/gaffergrid-film-set-planner/id6824168173">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kabler og spændingsfald på 230 V · GafferGrid</title>
+<meta name="description" content="Hvorfor lange, tynde kabler koster volt, hvordan du regner faldet ud, og hvor langt hvert kabel kan trækkes ved fuld last.">
+<meta name="apple-itunes-app" content="app-id=6824168173">
+<link rel="canonical" href="https://gaffergrid.com/da/guides/kabler-og-spaendingsfald/">
+<link rel="alternate" hreflang="da" href="https://gaffergrid.com/da/guides/kabler-og-spaendingsfald/">
+<link rel="alternate" hreflang="en-GB" href="https://gaffergrid.com/guides/cables-and-voltage-drop/">
+<link rel="alternate" hreflang="x-default" href="https://gaffergrid.com/guides/cables-and-voltage-drop/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GafferGrid">
+<meta property="og:url" content="https://gaffergrid.com/da/guides/kabler-og-spaendingsfald/">
+<meta property="og:title" content="Kabler og spændingsfald på 230 V · GafferGrid">
+<meta property="og:description" content="Hvorfor lange, tynde kabler koster volt, hvordan du regner faldet ud, og hvor langt hvert kabel kan trækkes ved fuld last.">
+<meta property="og:image" content="https://gaffergrid.com/assets/og-da.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="da_DK">
+<meta property="og:locale:alternate" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fbfbfc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0d0f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="/assets/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script>try{var s=localStorage.getItem("gg-site-theme");if(s==="dark"||s==="light")document.documentElement.dataset.theme=s}catch(e){}</script>
+<link rel="preload" href="/assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/kampagne.css">
+</head>
+<body>
+<a class="skip" href="#main">Gå til indholdet</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/da/" aria-label="GafferGrid"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25.235 4.18A15 15 0 1 0 30.644 12.75H17.25V15.25H28.477A12.5 12.5 0 1 1 23.696 6.15ZM22.464 7.726A10.5 10.5 0 1 0 26.473 16.75H17.25V19.25H23.31A8 8 0 1 1 20.925 9.696Z" fill="currentColor"/></svg><span class="gg-word">Gaffer<span>Grid</span></span></a>
+  <nav class="tnav" aria-label="Sektioner"><a href="/da/#how">Sådan virker det</a><a href="/da/#founding">Pris</a><a href="/da/#faq">FAQ</a></nav>
+  <a class="tbtn lang" href="/guides/cables-and-voltage-drop/" hreflang="en" lang="en" title="English" aria-label="English">EN</a>
+  <a class="tbtn solid" href="https://apps.apple.com/app/gaffergrid-film-set-planner/id6824168173?pt=126958435&ct=web-guide-cables&mt=12" rel="noopener" data-ct="web-guide-cables">Mac App Store</a>
+</div></header>
+<main id="main" class="wrap doc guide">
+  <p class="meta"><a href="/da/guides/">Guides</a> · <time datetime="2026-11-24">24. november 2026</time></p>
+  <h1>Gafferens guide til kabler og spændingsfald på 230 V</h1>
+  <p class="lead">Hvorfor lange, tynde kabler koster volt, hvordan du regner faldet ud, og hvor langt hvert kabel kan trækkes ved fuld last.</p>
+
+  <nav class="toc" aria-label="Indhold"><b>I denne guide</b><ol><li><a href="#hvorfor">Hvorfor spændingen falder</a></li><li><a href="#regn">Sådan regner du det ud</a></li><li><a href="#graense">Hvor meget er for meget</a></li><li><a href="#tabel">Hvor langt hvert kabel rækker</a></li><li><a href="#dagen">På dagen</a></li></ol></nav>
+  <h2 id="hvorfor">1. Hvorfor spændingen falder</h2>
+  <p>Et kabel har modstand, så en del af spændingen går tabt hen ad vejen. Jo længere og tyndere kablet er, og jo mere strøm der går i det, jo mere taber du. Er der for lidt spænding ved lampen, kan LED og HMI flimre, blive svagere eller slå fra. Det er som trykket for enden af en meget lang haveslange.</p>
+  <h2 id="regn">2. Sådan regner du det ud</h2>
+  <p>For kobberkabel ved driftstemperatur er resistiviteten ca. 0,0225 Ω·mm²/m. Strømmen går ud og tilbage, så et enfaset træk tæller længden to gange.</p>
+  <div class="calc"><p><b>Enfaset 230 V:</b> fald i % = 2 × længde × ampere × 0,0225 ÷ mm² ÷ 230 × 100</p><p><b>Trefaset 400 V</b> (lige last): fald i % = længde × ampere × 0,0225 ÷ mm² ÷ 230 × 100</p></div>
+  <p>Eksempel: en tungsten på 2 kW (8,7 A) for enden af 40 m kabel på 2,5 mm²: 2 × 40 × 8,7 × 0,0225 ÷ 2,5 ÷ 230 × 100 ≈ <b>2,7 %</b>. Fint på fast strøm. Dobbelt så stor lampe giver dobbelt så stort fald.</p>
+  <p>Tæl hele trækket fra udtaget til lampen med, forlængere inklusive. Tre kabler på 10 m er ét kabel på 30 m.</p>
+  <h2 id="graense">3. Hvor meget er for meget</h2>
+  <p>GafferGrid advarer, når faldet fra udtaget til lampen er over <b>3 % på fast strøm</b> eller <b>5 % på generator</b>. Det er forsigtige tal til planlægning, på linje med de vejledende værdier i IEC 60364-5-52 (bilag G). Kablets mærkning og de lokale regler kommer først.</p>
+  <h2 id="tabel">4. Hvor langt hvert kabel rækker ved fuld last</h2>
+  <p>Med det tværsnit, der er typisk for hvert stik på gummikabel (H07RN-F), belastet med stikkets fulde størrelse:</p>
+  <div class="tw"><table class="t"><thead><tr><th>Kabel</th><th>mm²</th><th>3 % (fast strøm)</th><th>5 % (generator)</th></tr></thead><tbody>
+    <tr><td>Enfaset 16 A</td><td>2,5</td><td>24 m</td><td>40 m</td></tr>
+    <tr><td>Enfaset 32 A</td><td>6</td><td>28 m</td><td>47 m</td></tr>
+    <tr><td>Trefaset 16 A</td><td>2,5</td><td>47 m</td><td>79 m</td></tr>
+    <tr><td>Trefaset 32 A</td><td>6</td><td>57 m</td><td>95 m</td></tr>
+    <tr><td>Trefaset 63 A</td><td>16</td><td>77 m</td><td>129 m</td></tr>
+    <tr><td>Trefaset 125 A</td><td>35</td><td>85 m</td><td>143 m</td></tr></tbody></table></div>
+  <p>Ved halv last rækker kablet dobbelt så langt. Derfor er et enfaset 16 A-træk på 25 m fint til en LED på 600 W, men ikke til fulde 16 A tungsten på fast strøm.</p>
+  <h2 id="dagen">5. På dagen</h2>
+  <ul>
+    <li><b>Rul kablet helt ud.</b> Et kabel i en rulle kan ikke komme af med varmen og kan blive farligt varmt, når der går meget strøm i det.</li>
+    <li><b>Tag et tykkere kabel på lange træk</b>, eller flyt tavlen tættere på, i stedet for at forlænge og forlænge.</li>
+    <li><b>Læg kablerne langs væggene</b> og gennem dørene, ikke på tværs af gangveje, og dæk dem med måtter eller kabelbroer, hvor folk går.</li>
+    <li><b>Mærk på stikkene.</b> Et varmt stik er tegn på dårlig forbindelse eller for meget last.</li>
+  </ul>
+  <aside class="app" aria-label="GafferGrid"><h2>Se faldet på hvert kabel</h2><p>I GafferGrid lægger Læg kabler hvert kabel fra udtaget rundt om møblerne til lampen. Hvert kabel får sin længde og sit spændingsfald, og er et træk over grænsen, får du et forslag: et tykkere kabel eller en kortere vej. Længderne går direkte i grejlisten, rundet op til det, udlejerne har.</p><div class="store-cta"><a class="store simple" href="https://apps.apple.com/app/gaffergrid-film-set-planner/id6824168173?pt=126958435&ct=web-guide-cables&mt=12" rel="noopener" data-ct="web-guide-cables" aria-label="Hent i Mac App Store"><span class="store-app"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="ggk14" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="31" y2="31"><stop offset="0" stop-color="#fbfbfc"/><stop offset=".38" stop-color="#c9ccd1"/><stop offset=".5" stop-color="#f2f3f5"/><stop offset=".72" stop-color="#a9adb3"/><stop offset="1" stop-color="#e6e8eb"/></linearGradient></defs><path d="M25.235 4.18A15 15 0 1 0 30.644 12.75H17.25V15.25H28.477A12.5 12.5 0 1 1 23.696 6.15ZM22.464 7.726A10.5 10.5 0 1 0 26.473 16.75H17.25V19.25H23.31A8 8 0 1 1 20.925 9.696Z" fill="url(#ggk14)"/></svg></span><span class="store-t"><b>Mac App Store</b></span></a></div><p class="fine" style="margin-top:12px">Prøv alle værktøjer gratis · Ingen konto, virker uden net</p></aside>
+  <div class="card warn"><p>GafferGrid er et planlægningsværktøj, ikke en godkendelse. En kvalificeret person (gaffer eller elektriker) skal godkende fordelingen på stedet efter de lokale regler. Arbejde på faste installationer og tavler skal laves af en autoriseret elektriker.</p></div>
+  <section class="related"><h2>Læs også</h2><ul class="lp-links"><li><a href="/da/guides/stroemberegner/"><b>Strømberegner til filmsettet: ampere, faser og 80 %-reglen</b><small>Fra watt til ampere på 230 V, hvad almindelige lamper trækker, hvor mange der kan være på en gruppe, tre faser og generatorer, med tallene.</small></a></li><li><a href="/da/guides/stroem-paa-location/"><b>Sådan planlægger du strøm til en location: faser og 80 %-reglen</b><small>Regn hver lampe med det, den trækker fra væggen, hold hver gruppe og fase under 80 %, og fordel lasten, før du kører ud.</small></a></li></ul></section>
+</main>
+<script src="/assets/kampagne.js" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"Gafferens guide til kabler og spændingsfald på 230 V","description":"Hvorfor lange, tynde kabler koster volt, hvordan du regner faldet ud, og hvor langt hvert kabel kan trækkes ved fuld last.","inLanguage":"da","datePublished":"2026-11-24","dateModified":"2026-11-24","mainEntityOfPage":"https://gaffergrid.com/da/guides/kabler-og-spaendingsfald/","url":"https://gaffergrid.com/da/guides/kabler-og-spaendingsfald/","image":"https://gaffergrid.com/assets/press/gaffergrid-da-04-power-1440.jpg","author":{"@type":"Organization","name":"DeepInkCode","url":"https://gaffergrid.com/","email":"hello@gaffergrid.com","logo":"https://gaffergrid.com/assets/icon-512.png"},"publisher":{"@type":"Organization","name":"DeepInkCode","url":"https://gaffergrid.com/","email":"hello@gaffergrid.com","logo":"https://gaffergrid.com/assets/icon-512.png"}}
+</script>
+<footer class="foot"><div class="wrap">
+  <a class="brand" href="/da/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25.235 4.18A15 15 0 1 0 30.644 12.75H17.25V15.25H28.477A12.5 12.5 0 1 1 23.696 6.15ZM22.464 7.726A10.5 10.5 0 1 0 26.473 16.75H17.25V19.25H23.31A8 8 0 1 1 20.925 9.696Z" fill="currentColor"/></svg><span class="gg-word">Gaffer<span>Grid</span></span></a>
+  <span>© 2026 DeepInkCode</span>
+  <button class="tbtn icon" type="button" data-theme-toggle aria-label="Mørk eller lys" title="Mørk eller lys"><svg class="theme-moon" viewBox="0 0 20 20"><path d="M16 12.5 A6.5 6.5 0 1 1 7.5 4 A5.2 5.2 0 0 0 16 12.5 Z"/></svg><svg class="theme-sun" viewBox="0 0 20 20"><circle cx="10" cy="10" r="3.4"/><path d="M10 2.5 V4.3 M10 15.7 V17.5 M2.5 10 H4.3 M15.7 10 H17.5 M4.7 4.7 L6 6 M14 14 L15.3 15.3 M4.7 15.3 L6 14 M14 6 L15.3 4.7"/></svg></button>
+  <nav aria-label="Footer"><a href="/da/guides/">Guides</a><a href="/da/press/">Presse</a><a href="/da/privacy.html">Privatliv</a><a href="/da/support.html">Support</a><a href="mailto:hello@gaffergrid.com">hello@gaffergrid.com</a><a href="/guides/cables-and-voltage-drop/" hreflang="en" lang="en">English</a></nav>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

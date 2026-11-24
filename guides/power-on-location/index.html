@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en" data-store="https://apps.apple.com/app/gaffergrid-film-set-planner/id6824168173">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Power on location: phases and the 80% rule · GafferGrid</title>
+<meta name="description" content="Count every lamp at what it draws from the wall, keep each circuit and phase under 80%, and spread the load before you leave the office.">
+<meta name="apple-itunes-app" content="app-id=6824168173">
+<link rel="canonical" href="https://gaffergrid.com/guides/power-on-location/">
+<link rel="alternate" hreflang="en-GB" href="https://gaffergrid.com/guides/power-on-location/">
+<link rel="alternate" hreflang="da" href="https://gaffergrid.com/da/guides/stroem-paa-location/">
+<link rel="alternate" hreflang="x-default" href="https://gaffergrid.com/guides/power-on-location/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="GafferGrid">
+<meta property="og:url" content="https://gaffergrid.com/guides/power-on-location/">
+<meta property="og:title" content="Power on location: phases and the 80% rule · GafferGrid">
+<meta property="og:description" content="Count every lamp at what it draws from the wall, keep each circuit and phase under 80%, and spread the load before you leave the office.">
+<meta property="og:image" content="https://gaffergrid.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="da_DK">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#fbfbfc" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0d0f" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/assets/favicon-96.png" type="image/png" sizes="96x96">
+<link rel="icon" href="/assets/favicon-48.png" type="image/png" sizes="48x48">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script>try{var s=localStorage.getItem("gg-site-theme");if(s==="dark"||s==="light")document.documentElement.dataset.theme=s}catch(e){}</script>
+<link rel="preload" href="/assets/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/kampagne.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="/" aria-label="GafferGrid"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25.235 4.18A15 15 0 1 0 30.644 12.75H17.25V15.25H28.477A12.5 12.5 0 1 1 23.696 6.15ZM22.464 7.726A10.5 10.5 0 1 0 26.473 16.75H17.25V19.25H23.31A8 8 0 1 1 20.925 9.696Z" fill="currentColor"/></svg><span class="gg-word">Gaffer<span>Grid</span></span></a>
+  <nav class="tnav" aria-label="Sections"><a href="/#how">How it works</a><a href="/#founding">Pricing</a><a href="/#faq">FAQ</a></nav>
+  <a class="tbtn lang" href="/da/guides/stroem-paa-location/" hreflang="da" lang="da" title="Dansk" aria-label="Dansk">DA</a>
+  <a class="tbtn solid" href="https://apps.apple.com/app/gaffergrid-film-set-planner/id6824168173?pt=126958435&ct=web-guide-power&mt=12" rel="noopener" data-ct="web-guide-power">Mac App Store</a>
+</div></header>
+<main id="main" class="wrap doc guide">
+  <p class="meta"><a href="/guides/">Guides</a> · <time datetime="2026-11-24">24 November 2026</time></p>
+  <h1>How to plan power for a location: phases and the 80% rule</h1>
+  <p class="lead">Count every lamp at what it draws from the wall, keep each circuit and phase under 80%, and spread the load before you leave the office.</p>
+
+  <nav class="toc" aria-label="Contents"><b>In this guide</b><ol><li><a href="#outlets">Find out what’s there</a></li><li><a href="#amps">What each lamp draws</a></li><li><a href="#rule">The 80% rule</a></li><li><a href="#phases">Spreading the load over phases</a></li><li><a href="#example">A worked example</a></li><li><a href="#gen">On a generator</a></li></ol></nav>
+  <h2 id="outlets">1. Find out what’s there</h2>
+  <p>Before you plan a single lamp, find out what power the location actually has. On the recce, look for three things:</p>
+  <ul>
+    <li><b>The board.</b> Which breaker protects which sockets, and how big are they? A room’s sockets usually share one circuit, so four sockets on the same wall are one breaker, not four.</li>
+    <li><b>What else is on it.</b> A fridge, a heater or a coffee machine on the same circuit eats into your margin. Ask the location, and ask whether you may switch things off.</li>
+    <li><b>Any bigger outlets.</b> A blue CEE outlet is single-phase 230 V (16 or 32 A). A red CEE outlet is three-phase 400 V, which gives you three 230 V phases, each good for the outlet’s rating (16, 32, 63 or 125 A).</li>
+  </ul>
+  <p>Write the outlets and the breakers down. That’s your budget.</p>
+  <h2 id="amps">2. Work out what each lamp draws</h2>
+  <p>Count every lamp at full output, even if you plan to dim it. Someone will turn it up. And use what it draws from the wall, not the number in its name: an LED’s driver adds to it, so a 600 W-class LED typically draws around 720 W. The datasheet tells you.</p>
+  <div class="calc"><p><b>Current (A) = watts ÷ (230 V × power factor)</b></p><p>Power factor: about 0.9 for LEDs and HMI ballasts, 1 for tungsten.</p><p>600 W-class LED, drawing 720 W: 720 ÷ (230 × 0.9) ≈ <b>3.5 A</b></p><p>2 kW tungsten: 2000 ÷ 230 ≈ <b>8.7 A</b></p></div>
+  <p>For an HMI, use the ballast’s maximum input from the datasheet. It’s often more than the lamp’s wattage suggests.</p>
+  <h2 id="rule">3. The 80% rule</h2>
+  <p>A breaker is sized for its rated current, but lamps run for hours, and a circuit that sits at 100% all day runs hot and trips. Gaffers plan the continuous load at <b>no more than 80%</b> of the breaker, and the same goes for each phase of a generator.</p>
+  <div class="tw"><table class="t"><thead><tr><th>Breaker or outlet</th><th>Plan for at most</th></tr></thead><tbody>
+    <tr><td>10 A</td><td>8 A</td></tr><tr><td>13 A plug (the fuse in the plug)</td><td>10.4 A</td></tr><tr><td>16 A</td><td>12.8 A</td></tr><tr><td>32 A, per phase</td><td>25.6 A</td></tr><tr><td>63 A, per phase</td><td>50.4 A</td></tr></tbody></table></div>
+  <p>The 80% figure is a rule of thumb for planning, not a regulation. The breakers, the cable and the local rules still decide.</p>
+  <h2 id="phases">4. Spread the load over the phases</h2>
+  <p>On a three-phase outlet, each phase is its own budget. Put the heaviest lamp on first, then add each lamp to the lightest phase. You end up with phases that are roughly even, which is kinder to the supply and leaves room for the lamp the DoP asks for at 2 am.</p>
+  <p>From a red outlet you go through a distro with its own breakers and RCD, which breaks it down into 16 A outlets. Smaller lamps can share a six-way box on one of those, as long as the circuit stays under 80%.</p>
+  <h2 id="example">5. A worked example: a kitchen at night</h2>
+  <p>Five lamps: a 2 kW tungsten through the window, two 600 W-class LEDs, a 300 W-class LED (about 350 W from the wall) and a 60 W tube.</p>
+  <div class="tw"><table class="t"><thead><tr><th>Lamp</th><th>From the wall</th><th>Current</th></tr></thead><tbody>
+    <tr><td>Tungsten 2 kW</td><td>2000 W</td><td>8.7 A</td></tr><tr><td>LED 600 W class ×2</td><td>2 × 720 W</td><td>2 × 3.5 A</td></tr><tr><td>LED 300 W class</td><td>350 W</td><td>1.7 A</td></tr><tr><td>LED tube</td><td>60 W</td><td>0.3 A</td></tr><tr><th>Total</th><th>3850 W</th><th>17.7 A</th></tr></tbody></table></div>
+  <p><b>On two 16 A socket circuits</b> (12.8 A each), it won’t go on one. Split it: the tungsten and the 300 W LED on the kitchen circuit (10.4 A, 65%), the two 600 W LEDs and the tube on the living room’s (7.3 A, 46%). That works, as long as nothing else is on those circuits. The fridge on the kitchen circuit could push it over.</p>
+  <p><b>On a red 32 A outlet</b> (25.6 A per phase): tungsten on L1 (8.7 A, 27%), a 600 W LED and the 300 W LED on L2 (5.2 A, 16%), the other 600 W LED and the tube on L3 (3.8 A, 12%). Plenty of room, and now you know how much.</p>
+  <h2 id="gen">6. On a generator</h2>
+  <p>The same rule applies per phase: plan for at most about 80% of the generator’s rating. A generator is rated in kVA, and for lamp load you can count on about 0.8 kW per kVA. Keep the phases close to even, and don’t run a diesel very lightly for long: much below a third of its rating, it doesn’t burn clean. Put it well away from set with the exhaust pointing away from people, and remember the long cable back costs volts (see the guide on voltage drop).</p>
+  <aside class="app" aria-label="GafferGrid"><h2>Let GafferGrid do the sums</h2><p>Put the lamps on the plan and the outlets where they are. GafferGrid counts every lamp at what it draws from the wall, places the heaviest first, keeps every circuit and phase under 80%, picks the distros and runs the cables. If it doesn’t fit, it tells you, and the gear list is ready for the hire company.</p><div class="store-cta"><a class="store simple" href="https://apps.apple.com/app/gaffergrid-film-set-planner/id6824168173?pt=126958435&ct=web-guide-power&mt=12" rel="noopener" data-ct="web-guide-power" aria-label="Download on the Mac App Store"><span class="store-app"><svg viewBox="0 0 32 32" aria-hidden="true"><defs><linearGradient id="ggk11" gradientUnits="userSpaceOnUse" x1="1" y1="1" x2="31" y2="31"><stop offset="0" stop-color="#fbfbfc"/><stop offset=".38" stop-color="#c9ccd1"/><stop offset=".5" stop-color="#f2f3f5"/><stop offset=".72" stop-color="#a9adb3"/><stop offset="1" stop-color="#e6e8eb"/></linearGradient></defs><path d="M25.235 4.18A15 15 0 1 0 30.644 12.75H17.25V15.25H28.477A12.5 12.5 0 1 1 23.696 6.15ZM22.464 7.726A10.5 10.5 0 1 0 26.473 16.75H17.25V19.25H23.31A8 8 0 1 1 20.925 9.696Z" fill="url(#ggk11)"/></svg></span><span class="store-t"><b>Mac App Store</b></span></a></div><p class="fine" style="margin-top:12px">Try every tool for free · No account, works offline</p></aside>
+  <figure class="shot"><img src="/assets/press/gaffergrid-en-04-power-1440.jpg" width="1440" height="900" alt="GafferGrid’s Power tab: two lamps cabled to a 16 A distro on a red 16 A outlet, with L1, L2 and L3 shown." loading="lazy" decoding="async"><figcaption>The Power tab in GafferGrid: every phase, and how full it is.</figcaption></figure>
+  <div class="card warn"><p>GafferGrid is a planning tool, not an approval. A qualified person (gaffer or electrician) must approve the distribution on site under local regulations. Work on fixed installations and distribution boards must be done by an authorised electrician.</p></div>
+  <section class="related"><h2>Read next</h2><ul class="lp-links"><li><a href="/guides/power-calculator/"><b>Film set power calculator: amps, phases and the 80% rule</b><small>Watts to amps on 230 V, what common lamps draw, how many fit on a circuit, three phases and generators, with the numbers.</small></a></li><li><a href="/guides/cables-and-voltage-drop/"><b>A gaffer's guide to cables and voltage drop on 230 V</b><small>Why long, thin cables cost you volts, how to work out the drop, and how far you can run each cable at full load.</small></a></li></ul></section>
+</main>
+<script src="/assets/kampagne.js" defer></script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Article","headline":"How to plan power for a location: phases and the 80% rule","description":"Count every lamp at what it draws from the wall, keep each circuit and phase under 80%, and spread the load before you leave the office.","inLanguage":"en-GB","datePublished":"2026-11-24","dateModified":"2026-11-24","mainEntityOfPage":"https://gaffergrid.com/guides/power-on-location/","url":"https://gaffergrid.com/guides/power-on-location/","image":"https://gaffergrid.com/assets/press/gaffergrid-en-04-power-1440.jpg","author":{"@type":"Organization","name":"DeepInkCode","url":"https://gaffergrid.com/","email":"hello@gaffergrid.com","logo":"https://gaffergrid.com/assets/icon-512.png"},"publisher":{"@type":"Organization","name":"DeepInkCode","url":"https://gaffergrid.com/","email":"hello@gaffergrid.com","logo":"https://gaffergrid.com/assets/icon-512.png"}}
+</script>
+<footer class="foot"><div class="wrap">
+  <a class="brand" href="/"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M25.235 4.18A15 15 0 1 0 30.644 12.75H17.25V15.25H28.477A12.5 12.5 0 1 1 23.696 6.15ZM22.464 7.726A10.5 10.5 0 1 0 26.473 16.75H17.25V19.25H23.31A8 8 0 1 1 20.925 9.696Z" fill="currentColor"/></svg><span class="gg-word">Gaffer<span>Grid</span></span></a>
+  <span>© 2026 DeepInkCode</span>
+  <button class="tbtn icon" type="button" data-theme-toggle aria-label="Dark or light" title="Dark or light"><svg class="theme-moon" viewBox="0 0 20 20"><path d="M16 12.5 A6.5 6.5 0 1 1 7.5 4 A5.2 5.2 0 0 0 16 12.5 Z"/></svg><svg class="theme-sun" viewBox="0 0 20 20"><circle cx="10" cy="10" r="3.4"/><path d="M10 2.5 V4.3 M10 15.7 V17.5 M2.5 10 H4.3 M15.7 10 H17.5 M4.7 4.7 L6 6 M14 14 L15.3 15.3 M4.7 15.3 L6 14 M14 6 L15.3 4.7"/></svg></button>
+  <nav aria-label="Footer"><a href="/guides/">Guides</a><a href="/press/">Press</a><a href="/privacy.html">Privacy</a><a href="/support.html">Support</a><a href="mailto:hello@gaffergrid.com">hello@gaffergrid.com</a><a href="/da/guides/stroem-paa-location/" hreflang="da" lang="da">Dansk</a></nav>
+</div></footer>
+<script src="/assets/site.js" defer></script>
+</body>
+</html>

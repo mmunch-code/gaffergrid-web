@@ -1401,3 +1401,52 @@ main h2 { font-size: clamp(28px, 4.2vw, 40px) !important; }
   .foot { margin-top: 64px; }
 }
 @media (max-width: 760px) { .found { padding-top: 28px; } } /* Næste-bjælken over priserne giver allerede luft */
+
+/* ---------- 24. nov (Marcus: "man får ikke rigtig 'Næste' med"): hele rejsen på én skærm på laptops ----------
+   Fanerne, trinnet og Tilbage · prikkerne · Næste skal kunne ses uden at rulle, når "How it works" står øverst (fx 1280 × 650,
+   1440 × 780, 1512 × 860 og 1920 × 945 i Chrome ved 100 %). Intet skjules: luften over fanerne, trinnets luft, tegningerne,
+   pakkelisten og arkene bliver mindre efter skærmhøjden. --s går fra 0 (650 px høj) til 210px (860 px høj), og --t fra 0 (861)
+   til 84px (945): ved 860 og 945 er alt som før, imellem og under glider det jævnt. Luften over fanerne er mindst 68 px, så
+   topbjælken (glas-pillen) aldrig dækker fanerne. Kun med mus/pegeplade (pointer: fine): telefon og iPad (også på langs) er uændrede. */
+@media (min-width: 821px) and (max-height: 860px) and (pointer: fine) {
+  .deck-on { --s: clamp(0px, calc(100svh - 650px), 210px); }
+  /* luften over fanerne: topbjælken (glas-pillen, 64 px) svæver her, når man har klikket på "How it works", så den må ikke dække fanerne */
+  .deck-on .journey, .deck-on .journey.pinned { padding-top: calc(68px + var(--s) * .019); }
+  .deck-on .step.on { padding-top: calc(8px + var(--s) * .0476); padding-bottom: calc(6px + var(--s) * .0381); margin-top: calc(6px + var(--s) * .019); }
+  .deck-on .step-head { margin-bottom: calc(8px + var(--s) * .019); }
+  .deck-on .step-head h2 { font-size: calc(22px + var(--s) * .019) !important; }
+  .deck-on .step-head > p.try { margin-top: calc(3px + var(--s) * .0143); }
+  .deck-on #frame .camdemo, .deck-on #light .camdemo, .deck-on #power .pwdemo { row-gap: calc(8px + var(--s) * .0286); }
+  .deck-on #frame .cam-facts, .deck-on #light .cam-view > .facts, .deck-on #power .pw-facts,
+  .deck-on #frame .cam-lens, .deck-on #light .lit-looks, .deck-on #power .pw-tools { margin-top: calc(12px + var(--s) * .0095); }
+  .deck-on #frame .camdemo::before, .deck-on #light .camdemo::before, .deck-on #power .pwdemo::before { margin-bottom: calc(-10px - var(--s) * .019); }
+  .deck-on #frame .cam-plan { height: calc(172px + var(--s) * .2286); }
+  /* tegningen bliver ikke smallere, end at "Drag the camera · use the dot to turn it" kan stå under den (ved 860 px høj: ingen virkning) */
+  .deck-on #frame .cam-plan, .deck-on #light .cam-plan { min-width: calc(256px - var(--s) * .125); }
+  .deck-on #light .cam-plan { height: calc(166px + var(--s) * .1429); }
+  .deck-on #power .pw-plan { height: calc(172px + var(--s) * .2762); }
+  .deck-on #power .pw-panel { padding: calc(14px + var(--s) * .0286) 20px calc(12px + var(--s) * .0286); }
+  .deck-on #power .pw-panel .pw-t { margin: 4px 0 calc(10px + var(--s) * .019); }
+  .deck-on .step .step-fine { margin-top: calc(8px + var(--s) * .0476); max-width: 110ch; }
+  /* kamerabilledet i Framing bliver ikke højere end tegningen ved siden af (ved 860 px høj: ingen virkning) */
+  .deck-on #frame .cam-frame { justify-self: center; width: 100%; max-width: calc((172px + var(--s) * .2286) * 16 / 9); }
+  .deck-on #production .prod { padding: calc(36px + var(--s) * .0286) calc(14px + var(--s) * .019) calc(6px + var(--s) * .0286); }
+  .deck-on #production .prod-r { padding: calc(8px + var(--s) * .0381) calc(14px + var(--s) * .019); }
+  .deck-on #production .pk-kit { margin-top: calc(4px + var(--s) * .019); font-size: calc(11.5px + var(--s) * .0071); }
+  .deck-on #production .pk button { min-height: calc(20px + var(--s) * .0381); padding: calc(1px + var(--s) * .0048) 0; font-size: calc(12.5px + var(--s) * .0048); }
+  .deck-on #production .ps { margin-bottom: calc(10px + var(--s) * .0286); }
+  .deck-on #production .day li { padding: calc(4px + var(--s) * .0095) 0; }
+  .deck-on .deck-nav { margin-top: calc(4px + var(--s) * .019); }
+}
+@media (min-width: 980px) and (max-height: 860px) and (pointer: fine) { /* Levering: arkene (196 px brede ved 860 px høj) */
+  .deck-on #deliver .fan { --sw: calc(148px + var(--s) * .2286); --sp: calc(128px + var(--s) * .2); }
+  .deck-on #deliver .deliver-cta { margin-top: calc(8px + var(--s) * .0381); }
+}
+@media (min-width: 821px) and (min-height: 861px) and (pointer: fine) {
+  .deck-on { --t: clamp(0px, calc(100svh - 861px), 84px); }
+  .deck-on .journey, .deck-on .journey.pinned { padding-top: calc(68px + var(--t) * .0476); }
+  .deck-on #frame .cam-plan, .deck-on #light .cam-plan { height: calc(270px + var(--t) * .5952); }
+  .deck-on #power .pw-plan { height: calc(263px + var(--t) * .7976); }
+  .deck-on #production .pk button { min-height: calc(26px + var(--t) * .0952); padding: calc(1px + var(--t) * .0357) 0; }
+}
+
