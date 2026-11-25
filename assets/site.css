@@ -3,7 +3,7 @@
    Farverne er appens tokens (web/tokens.css). Mørk følger systemet; data-theme="light"/"dark" vælges med knappen i toppen. */
 :root {
   --g0: #fbfbfc; --g1: #f3f3f5; --g2: #ffffff; --g3: #ebebee; --g4: #e2e2e6;
-  --t1: rgba(10, 11, 13, .92); --t2: rgba(10, 11, 13, .62); --t3: rgba(10, 11, 13, .46);
+  --t1: rgba(10, 11, 13, .92); --t2: rgba(10, 11, 13, .62); --t3: rgba(10, 11, 13, .6); /* t3 .46 → .6 (25. nov): mindst 4,5:1 på siden, kortene og i kanten af vignetten */
   --hair: rgba(10, 11, 13, .08); --hair2: rgba(10, 11, 13, .14);
   --hi: #17181b; --hi-fg: #ffffff;
   --glass: rgba(251, 251, 252, .78);
