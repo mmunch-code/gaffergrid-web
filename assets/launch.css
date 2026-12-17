@@ -318,7 +318,7 @@ body { background: var(--g0); }
 .hows, .sec { padding-top: 96px; }
 .how { padding: 32px 0; }
 .end { padding-top: 112px; }
-.how-txt .k em.badge, .plan .badge { background: transparent; color: var(--t2); border: 1px solid var(--hair2); font-weight: 500; padding: 2px 9px; }
+.how-txt .k em.badge { background: transparent; color: var(--t2); border: 1px solid var(--hair2); font-weight: 500; padding: 2px 9px; }
 .fgroup { border-top: 1px solid var(--hair); padding-top: 18px; }
 .fgroup h3 { margin-bottom: 10px; }
 .fgroup li { padding: 4px 0; }
@@ -349,7 +349,6 @@ body { background: var(--g0); }
 .rail a { display: flex; align-items: center; gap: 9px; padding: 16px 4px 6px 0; color: var(--t2); text-decoration: none; font: 500 14.5px var(--body); transition: color .16s var(--ease); }
 .rail a:hover { color: var(--t1); }
 .rail a:hover .num { border-color: var(--t2); color: var(--t1); }
-.rail svg, .step-k svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; flex: none; }
 @media (max-width: 760px) {
   .rail { grid-template-columns: 1fr; }
   .rail a { padding: 13px 0; border-bottom: 1px solid var(--hair); }
@@ -357,8 +356,6 @@ body { background: var(--g0); }
 
 .step { padding-top: 120px; }
 .step-head { display: grid; gap: 18px 56px; margin-bottom: 36px; }
-.step-k { color: var(--t2); }
-.step-k > span:not(.num) { color: var(--t2); }
 .step-txt h2 { font: 640 clamp(30px, 7vw, 50px)/1.06 var(--display); letter-spacing: -.035em; margin: 0 0 14px; text-wrap: balance; }
 .step-txt > p:not(.k) { color: var(--t2); font-size: 17px; margin: 0; max-width: 52ch; }
 .pts { list-style: none; margin: 0; padding: 0; align-self: end; }
@@ -583,13 +580,6 @@ section[tabindex="-1"]:focus, main[tabindex="-1"]:focus { outline: none; }
 @media (max-width: 979px) { .hshot { aspect-ratio: 16 / 12.4; } .hs-front { width: 62%; } }
 @media (max-width: 520px) { .hs-panel .hs-sub, .hs-ph small { display: none; } }
 
-/* Fire korte punkter under hero */
-.points { padding-top: 56px; }
-.points ul { list-style: none; margin: 0; padding: 26px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 20px; border-top: 1px solid var(--hair); }
-.points li { display: grid; gap: 5px; align-content: start; }
-.points svg { width: 22px; height: 22px; margin-bottom: 6px; fill: none; stroke: var(--t1); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
-.points b { font: 600 15.5px/1.3 var(--body); letter-spacing: -.01em; } .points span { color: var(--t2); font-size: 14.5px; line-height: 1.45; }
-@media (min-width: 980px) { .points { padding-top: 24px; } .points ul { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; } }
 
 /* Levering: fire ark viftet ud (rejse.js fylder dem), løft et frem, "Eksportér det hele" folder dem ned i en mappe */
 .fan { position: relative; --sw: 228px; --sp: 196px; --e: cubic-bezier(.65, 0, .35, 1); height: calc(30px + var(--sw) * 1.4143 + 56px); margin-top: 8px; }
@@ -667,8 +657,7 @@ section[tabindex="-1"]:focus, main[tabindex="-1"]:focus { outline: none; }
 /* ---------- Rejsen som slides (site/clean-1.0, Marcus 3. nov): appens intro-slides, men interaktive ---------- */
 /* Ét trin ad gangen, centreret, mørk grafit med en blød gradient. Etiketten "2 · Light", én overskrift, én linje og demoen. */
 .deck-on .step { display: none; padding-top: 0; }
-.deck-on .step.on { display: block; margin-top: 18px; padding: clamp(34px, 6vw, 64px) clamp(16px, 4vw, 48px) 28px; border-radius: 24px; border: 1px solid var(--hair);
-  background: radial-gradient(120% 80% at 50% 0%, var(--g2) 0%, var(--g1) 55%, var(--g0) 100%); }
+.deck-on .step.on { display: block; margin-top: 18px; padding: clamp(34px, 6vw, 64px) clamp(16px, 4vw, 48px) 28px; } /* 17. dec (Marcus): ingen ramme om trinnet, så gitteret fylder, og app-vinduet er det eneste, der står frem */
 .deck-on .step.on.in-r { animation: deckInR .38s cubic-bezier(.2, .8, .2, 1) both; }
 .deck-on .step.on.in-l { animation: deckInL .38s cubic-bezier(.2, .8, .2, 1) both; }
 @keyframes deckInR { from { opacity: 0; transform: translateX(28px); } }
@@ -676,10 +665,6 @@ section[tabindex="-1"]:focus, main[tabindex="-1"]:focus { outline: none; }
 .deck-on .step-head { grid-template-columns: 1fr; justify-items: center; text-align: center; gap: 12px; margin: 0 auto 32px; max-width: 46ch; }
 .deck-on .step-head h2 { font: 640 clamp(28px, 5.4vw, 44px)/1.08 var(--display); letter-spacing: -.035em; margin: 0; text-wrap: balance; }
 .deck-on .step-head > p:not(.k) { color: var(--t2); margin: 0; font-size: 17px; }
-.deck-on .step-k { display: inline-flex; align-items: center; gap: 6px; font: 500 12px var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--t3, var(--t2)); margin: 0; }
-.deck-on .step-k .num { border: 0; padding: 0; min-width: 0; height: auto; width: auto; background: none; color: inherit; font: inherit; }
-.deck-on .step-k .num::after { content: " ·"; }
-.deck-on .step-k .badge { margin-left: 6px; }
 .deck-on .step .step-fine { margin: 18px auto 0; text-align: center; }
 /* Bunden: Tilbage (rund ikon-knap) · prikkerne · Næste (lys knap) */
 .deck-nav { display: none; }
@@ -699,21 +684,19 @@ section[tabindex="-1"]:focus, main[tabindex="-1"]:focus { outline: none; }
 .deck-on .journey.pinned { padding-top: 8px; background: color-mix(in srgb, var(--g0) 82%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
 .deck-on .journey.pinned .head { display: none; }
 .deck-on .rail a[aria-current] { color: var(--t1); }
-.deck-on .rail a[aria-current] .num { border-color: var(--t1); color: var(--t1); }
+.deck-on .rail .num { width: auto; height: auto; border: 0; color: var(--t3); font: inherit; }
+.deck-on .rail a[aria-current] .num { color: var(--t2); }
 .deck-on .rail li { position: relative; }
 .deck-on .rail a[aria-current]::after { content: ""; position: absolute; left: 0; right: 12px; top: -1px; height: 2px; background: var(--t1); border-radius: 1px; }
 @media (max-width: 720px) {
   .deck-on .rail { grid-template-columns: repeat(5, minmax(0, 1fr)); }
   .deck-on .rail a { padding: 10px 0 6px; border-bottom: 0; justify-content: center; font-size: 0; }
   .deck-on .rail a .num { font-size: 12px; }
-  .deck-on .rail a svg { display: none; }
-  .deck-on .step.on { border-radius: 18px; }
 }
 @media (prefers-reduced-motion: reduce) { .deck-on .step.on.in-r, .deck-on .step.on.in-l { animation: none; } }
 /* Rettelser efter første gennemsyn: skjulte trin venter ikke på scroll-animationen; etiketten på én linje; bunden kun i rejsen */
 .deck-on.anim .step, .deck-on.anim .rail { opacity: 1; transform: none; }
 .deck-on .rail-mark { display: none; }
-.deck-on .step-k .num { display: inline; }
 .deck-on .deck-nav { visibility: hidden; opacity: 0; transition: opacity .2s, visibility 0s .2s; }
 .deck-on.deck-in .deck-nav { visibility: visible; opacity: 1; transition: opacity .2s; }
 /* I rejsen glider sidens topbjælke væk, så trinbjælken står alene øverst (ingen to bjælker oven i hinanden) */
@@ -723,11 +706,10 @@ section[tabindex="-1"]:focus, main[tabindex="-1"]:focus { outline: none; }
 .deck-on .deliver-cta { display: grid; justify-items: center; text-align: center; gap: 10px; }
 
 /* ---------- 4. nov (Marcus): hele trinnet, også Næste, skal kunne ses på én skærm, mens man prøver demoen ---------- */
-.deck-on .step.on { max-width: 880px; margin: 16px auto 0; padding: 28px clamp(16px, 4vw, 40px) 20px; background: none; border-color: var(--hair); border-radius: 18px; }
+.deck-on .step.on { max-width: 880px; margin: 16px auto 0; padding: 28px clamp(16px, 4vw, 40px) 20px; }
 .deck-on .step-head { margin-bottom: 24px; gap: 6px; }
 .deck-on .step-head h2 { font-size: clamp(24px, 3.4vw, 32px); }
 .deck-on .step-head > p:not(.k) { font-size: 15px; }
-.deck-on .step-k { font-size: 11px; }
 .deck-on .deck-nav { position: static; margin: 20px auto 0; padding: 0; background: none; border-color: transparent; -webkit-backdrop-filter: none; backdrop-filter: none; }
 .deck-on .camdemo, .deck-on .pwdemo { gap: 20px; }
 .deck-on .cam-facts { margin-top: 16px; }
@@ -761,9 +743,7 @@ main, footer { position: relative; z-index: 1; }
 main h2 { font-size: clamp(28px, 4.2vw, 40px) !important; }
 .deck-on .step-head h2 { font-size: clamp(26px, 3.4vw, 34px) !important; }
 .hero .lead { font-size: 16px; }
-/* Rammen om trinnet og demoerne står tydeligere */
-.deck-on .step.on { border-color: rgba(255, 255, 255, .16); }
-:root[data-theme-now="light"].deck-on .step.on { border-color: rgba(0, 0, 0, .16); }
+/* Rammen om demoerne står tydeligere */
 .deck-on .stage, .deck-on .pw-plan, .deck-on .pw-panel { box-shadow: 0 0 0 1px rgba(255, 255, 255, .12); }
 /* Vis det, sig det ikke: i rejsen er demoen forklaringen; linjen under overskriften og småteksten fjernes (demoens egen hjælp står i den) */
 .deck-on .step-head > p:not(.k) { display: none; }
@@ -775,9 +755,7 @@ main h2 { font-size: clamp(28px, 4.2vw, 40px) !important; }
 :root { --fp: #d3c5a6; }
 :root[data-theme-now="light"] { --fp: #75643f; }
 .price s.was { color: var(--t3); font: 500 17px/1.1 var(--body); text-decoration-thickness: 1.5px; text-decoration-color: color-mix(in srgb, var(--t2) 70%, transparent); margin-right: 2px; }
-.plan .until { margin: 0 0 6px; color: var(--fp); font: 500 13.5px/1.5 var(--body); }
-.plan .until b { font-weight: inherit; }
-.plan.hot .badge { color: var(--fp); border-color: color-mix(in srgb, var(--fp) 45%, transparent); }
+.plan .badge { padding: 0; border: 0; background: none; color: var(--fp); font: 500 13px var(--body); white-space: nowrap; } /* ren tekst, ikke en pille */
 /* ---------- 4. nov (Marcus): trinbjælken ud i siden, så den ikke hænger over resten af siden ----------
    Rejsen hænger ikke længere fast øverst. På brede skærme står trinene lodret i venstre side, kun mens man er i rejsen
    (.deck-in). På smalle skærme står de øverst i rejsen og ruller væk med den. */
@@ -785,7 +763,6 @@ main h2 { font-size: clamp(28px, 4.2vw, 40px) !important; }
 .deck-on .journey.pinned .head { display: block; }
 
 /* 16. nov (Marcus): trinene står igen som faner over demoen på alle skærmbredder (ikke i venstre side) */
-.plan .until { white-space: nowrap; }
 /* Én trinbjælke, der altid ser ens ud i den smalle udgave: tynd linje over, markering på det aktive trin, ingen glas */
 @media (max-width: 1239px) { .deck-on .rail { border-top: 1px solid var(--hair2); } .deck-on .rail a { padding: 12px 4px 4px 0; } }
 
@@ -805,8 +782,7 @@ main h2 { font-size: clamp(28px, 4.2vw, 40px) !important; }
 :root { --serif: "Geist", -apple-system, "Inter", system-ui, sans-serif; }
 .hero h1, main h2, .doc h1 { font-weight: 600 !important; letter-spacing: -.035em !important; line-height: 1.06 !important; }
 .hero h1 { font-size: clamp(38px, 6.4vw, 54px) !important; }
-.deck-on .step-k, .k, .eyebrow, .plan .badge { font-family: "Geist", var(--body); }
-.deck-on .step-k { letter-spacing: .2em; font-weight: 600; }
+.k, .eyebrow { font-family: "Geist", var(--body); }
 
 /* Lys-demoen (4. nov): fill-valg og dimmer; bounce som hvid plade, negativ som sort floppy på tegningen */
 .lit-ctl, .lit-dim { margin-top: 12px; }
@@ -868,15 +844,14 @@ main h2 { font-size: clamp(28px, 4.2vw, 40px) !important; }
 .day li.sh span { color: var(--t1); font-weight: 600; }
 
 /* Planerne (4. nov): hvad man får, som en tydelig liste; Gratis er indbydende */
-.plan .badge { white-space: nowrap; }
 .plan-d { color: var(--t2); font-size: 14px; }
 .plan-pts { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; font-size: 13.5px; color: var(--t1); }
 .plan-pts li { position: relative; padding-left: 22px; line-height: 1.4; }
 .plan-pts li::before { content: ""; position: absolute; left: 2px; top: 5px; width: 10px; height: 6px; border-left: 1.6px solid var(--t2); border-bottom: 1.6px solid var(--t2); transform: rotate(-45deg); }
-.plan-pts li.all { color: var(--t2); }
-.plan-pts li.plus { color: var(--fp); }
-.plan-pts li.plus::before { border-color: var(--fp); }
-.plan.free .badge { color: var(--t1); border-color: var(--t2); }
+/* Pro-listen står én gang under de tre priser og følger deres spalter (17. dec) */
+.pro-pts { padding: 4px 0 22px; } .pro-pts h3 { margin: 0; font: 500 14px/1.5 var(--body); color: var(--t2); }
+@media (min-width: 700px) { .pro-pts { grid-column: 1 / -1; } .pro-pts .plan-pts { grid-template-columns: repeat(3, 1fr); gap: 8px 28px; } }
+@media (min-width: 980px) { .plans { grid-template-rows: auto 1fr; } .plan.free { grid-row: 1 / span 2; } .pro-pts { grid-column: 2 / -1; padding-top: 10px; } }
 .plan.free::before { content: ""; position: absolute; left: 0; right: 0; top: -1px; height: 1.5px; background: var(--t2); opacity: .7; }
 
 .lit-k { margin-top: 6px; }
@@ -990,10 +965,9 @@ main h2 { font-size: clamp(28px, 4.2vw, 40px) !important; }
 .hs3-ok { color: rgba(255, 255, 255, .45); font-weight: 600; white-space: nowrap; transition: color .5s var(--ease); } .hs3-ok.on { color: #e9ebee; }
 /* Øjeblikkene under vinduet */
 .hs3-moments { display: inline-flex; gap: 4px; padding: 3px; border-radius: 999px; background: var(--g1); border: 1px solid var(--hair); }
-.hs3-moments button { position: relative; min-height: 32px; padding: 0 14px 0 24px; border: 0; border-radius: 999px; background: transparent; color: var(--t3); font: 500 13px var(--body); cursor: pointer; transition: color .2s var(--ease), background .2s var(--ease); }
-.hs3-moments button::before { content: ""; position: absolute; left: 11px; top: 50%; width: 6px; height: 6px; margin-top: -3px; border-radius: 50%; background: currentColor; opacity: .5; }
+.hs3-moments button { position: relative; min-height: 32px; padding: 0 14px; border: 0; border-radius: 999px; background: transparent; color: var(--t3); font: 500 13px var(--body); cursor: pointer; transition: color .2s var(--ease), background .2s var(--ease); }
 .hs3-moments button:hover { color: var(--t1); }
-.hs3-moments button[aria-pressed="true"] { color: var(--t1); background: var(--g2); box-shadow: 0 0 0 1px var(--hair); } .hs3-moments button[aria-pressed="true"]::before { opacity: 1; }
+.hs3-moments button[aria-pressed="true"] { color: var(--t1); background: var(--g2); box-shadow: 0 0 0 1px var(--hair); }
 .hs3-moments button:focus-visible { outline: 2px solid var(--sel, #8fb2ff); outline-offset: 2px; }
 @media (max-width: 979px) { .hs3-stage, .hshot.hs3:hover .hs3-stage { transform: rotateY(5deg) rotateX(2deg); } }
 @media (max-width: 520px) { .hs3-stage, .hshot.hs3:hover .hs3-stage { transform: none; } .hs3-ph-h small, .hs3-ph small { display: none; } .hs3-power { grid-template-columns: auto repeat(3, minmax(0, 1fr)); } .hs3-ok { grid-column: 1 / -1; } }
@@ -1001,17 +975,6 @@ main h2 { font-size: clamp(28px, 4.2vw, 40px) !important; }
 /* Større på en bred skærm: vinduet går lidt ud i margenen til højre, så teksten i det kan læses */
 @media (min-width: 980px) { .hshot.hs3 .hs3-stage { width: 116%; justify-self: start; } .hshot.hs3 .hs3-moments { margin-left: 16%; } }
 .hs3-power { font-size: max(10px, 1.5cqw); } .hs3-ph-h small, .hs3-ph small { font-size: max(8.5px, 1.25cqw); } .hs3-tag { font-size: max(9.5px, 1.45cqw); }
-/* Rammen om trinnene som samme liquid glass som topbaren (Marcus 4. nov aften) */
-.deck-on .step.on {
-  background: linear-gradient(180deg, rgba(255, 255, 255, .045), rgba(255, 255, 255, .01) 40%), color-mix(in srgb, var(--g0) 45%, transparent);
-  -webkit-backdrop-filter: blur(6px) saturate(130%); backdrop-filter: blur(6px) saturate(130%);
-  border: 1px solid rgba(255, 255, 255, .09);
-  box-shadow: 0 1px 0 rgba(255, 255, 255, .1) inset, 0 24px 60px -30px rgba(0, 0, 0, .6);
-}
-:root[data-theme-now="light"].deck-on .step.on {
-  background: linear-gradient(180deg, rgba(255, 255, 255, .6), rgba(255, 255, 255, .3)); border-color: rgba(0, 0, 0, .08);
-  box-shadow: 0 1px 0 rgba(255, 255, 255, .9) inset, 0 24px 60px -34px rgba(0, 0, 0, .25);
-}
 /* Spørgsmål centreret (Marcus 4. nov: de stod lidt off center) – overskrift, listen og linjen under på samme midterakse */
 #faq > .head, #faq .faq, #faq > .gaff { max-width: 800px; margin-left: auto; margin-right: auto; }
 /* Hero bygges op (Marcus 4. nov aften): billedet til højre kommer frem, når kameraet står (--v sættes af hero.js), og vinduet i væggen */
@@ -1020,15 +983,7 @@ main h2 { font-size: clamp(28px, 4.2vw, 40px) !important; }
 .hs3-win.lit .v-lit { opacity: var(--v, 0); } .hs3-win.lit .v-line { opacity: 0; transition: opacity .7s var(--ease); }
 .hs3-view .hs3-tag:empty { display: none; }
 .hs3-plan .w-win rect { fill: #0d0e10; stroke: rgba(233, 236, 240, .85); stroke-width: .02; } .hs3-plan .w-win line { stroke: rgba(233, 236, 240, .6); stroke-width: .012; }
-@media (max-width: 520px) { .hs3-moments { gap: 0; max-width: 100%; } .hs3-moments button { padding: 0 8px 0 17px; font-size: 12px; } .hs3-moments button::before { left: 7px; width: 5px; height: 5px; margin-top: -2.5px; } }
-/* Rammen om trinnene meget mere gennemsigtig (Marcus 4. nov aften): gitteret skal ses tydeligt igennem */
-.deck-on .step.on {
-  background: linear-gradient(180deg, rgba(255, 255, 255, .035), rgba(255, 255, 255, 0) 35%), rgba(11, 12, 14, .12);
-  -webkit-backdrop-filter: blur(1.5px) saturate(115%); backdrop-filter: blur(1.5px) saturate(115%);
-  border-color: rgba(255, 255, 255, .1);
-  box-shadow: 0 1px 0 rgba(255, 255, 255, .08) inset;
-}
-:root[data-theme-now="light"].deck-on .step.on { background: linear-gradient(180deg, rgba(255, 255, 255, .35), rgba(255, 255, 255, .1)); }
+@media (max-width: 520px) { .hs3-moments { gap: 0; max-width: 100%; } .hs3-moments button { padding: 0 12px; font-size: 12px; } }
 /* 3D-hældningen vendt (Marcus 4. nov): skærmen peger ind mod midten af siden (højre kant nærmest, venstre kant væk) */
 .hs3-stage { transform: rotateY(-9deg) rotateX(4deg); transform-origin: 60% 50%; }
 /* Klik på et trin må ikke låse vinduet lige (Marcus 4. nov): kun hover og tastaturfokus (:focus-visible) retter det op, så 3D-effekten bliver ved med at bevæge sig efter et klik */
@@ -1182,6 +1137,9 @@ main h2 { font-size: clamp(28px, 4.2vw, 40px) !important; }
   .deck-on #frame .cam-lens, .deck-on #light .lit-looks, .deck-on #power .pw-tools { margin-top: 14px; }
   .deck-on #frame .cam-strip { grid-template-columns: repeat(4, 112px); justify-content: start; }
   .deck-on #frame .cam-shot .cap, .deck-on #frame .cam-add > span:last-child { font-size: 11.5px; } }
+/* De smalleste telefoner (360 px): rækken med brændvidder deler bredden ligeligt i stedet for at skubbe demoen ud over kanten (17. dec) */
+@media (max-width: 979px) { main { overflow-x: clip; } } /* trinene glider ind fra siden uden at gøre siden bredere på telefon */
+@media (max-width: 400px) { .camdemo, .pwdemo { grid-template-columns: minmax(0, 1fr); } .cam-lens .seg { display: flex; width: 100%; } .cam-lens .seg button { flex: 1 1 0; min-width: 0; padding: 0 2px; } }
 /* Telefon: højde-knappen i Framing øverst til højre, så den ikke støder ind i vinket forneden eller dækker Maya (gennemgang 4. nov) */
 @media (max-width: 600px) { .cam-frame .cam-hgt { top: 8px; bottom: auto; right: 8px; } .cam-hgt b { font-size: 11px; padding: 0 4px; } .cam-hgt button { width: 22px; height: 22px; } }
 /* Lave skærme (fx 1024 × 768, gennemgang 4. nov): trinene strammes, så Næste altid kan ses uden at rulle */
@@ -1192,16 +1150,11 @@ main h2 { font-size: clamp(28px, 4.2vw, 40px) !important; }
   .deck-on #power .pw-plan { height: 250px; }
   .deck-on #light .lit-panel { margin-top: 0; }
   .deck-on .deck-nav { margin-top: 8px; } }
-/* Invitation til at prøve (Marcus 4. nov): under hvert trins overskrift en lille pille ("Try it · Drag the camera …",
-   uden prik siden 17. dec), og i hero linket "Try it here ↓" ned til demoen */
-.deck-on .step-head > p.try { display: inline-flex; align-items: center; margin: 10px 0 0; padding: 5px 12px; border-radius: 999px; font-size: 13px; color: var(--t2);
-  background: rgba(255, 255, 255, .04); border: 1px solid var(--hair); }
-.deck-on .step-head > p.try b { color: var(--t1); font-weight: 600; }
-.deck-on .step-head > p.try b::after { content: "·"; margin: 0 6px; color: var(--t3); font-weight: 400; }
-:root[data-theme-now="light"].deck-on .step-head > p.try { background: rgba(0, 0, 0, .03); }
+/* Linjen under hvert trins overskrift siger, hvad man kan gøre (17. dec: ren tekst, ikke en pille). I hero linket "Try it here ↓" */
+.deck-on .step-head > p.try { display: block; margin: 8px 0 0; font-size: 15px; color: var(--t2); }
 .try-link span { display: inline-block; transition: transform .25s var(--ease); } .try-link:hover span { transform: translateY(2px); }
-@media (min-width: 821px) and (max-height: 860px) { /* plads til "Try it"-pillen på lave skærme */
-  .deck-on .step-k { display: none; } .deck-on .step-head > p.try { margin-top: 6px; }
+@media (min-width: 821px) and (max-height: 860px) { /* plads til linjen under overskriften på lave skærme */
+  .deck-on .step-head > p.try { margin-top: 6px; }
   .deck-on .step-head h2 { font-size: 26px !important; }
   .deck-on #frame .cam-plan, .deck-on #light .cam-plan { height: 210px; } .deck-on #power .pw-plan { height: 230px; } }
 /* Heroens skygge (Marcus 4. nov: "hjørnerne på skyggen er der ikke helt"): en tæt kontaktskygge og en blød skygge uden negativ
@@ -1277,42 +1230,10 @@ main h2 { font-size: clamp(28px, 4.2vw, 40px) !important; }
 @media (min-width: 821px) and (max-height: 860px) { .deck-on #production .pk button { min-height: 28px; padding: 2px 0; font-size: 13.5px; } .deck-on #production .prod { padding: 42px 18px 12px; } }
 @media (min-width: 821px) and (min-height: 861px) { /* 1440 × 900: Næste skal kunne ses uden at rulle */
   .deck-on #light .lit-panel { min-height: 0; } .deck-on #light .cam-plan { height: 320px; } .deck-on #frame .cam-plan { height: 320px; } .deck-on #power .pw-plan { height: 330px; } }
-/* Punkterne under hero (Marcus 4. nov): ikke fire spalter, men én rolig, centreret række små piller med det, demoerne ikke viser */
-.points ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; padding-top: 22px; }
-.points li { display: inline-flex; align-items: center; gap: 9px; padding: 8px 14px 8px 11px; border-radius: 999px; border: 1px solid var(--hair); background: rgba(255, 255, 255, .025); }
-.points svg { width: 18px; height: 18px; margin: 0; flex: none; }
-.points b { font-size: 14px; } .points span { font-size: 13.5px; color: var(--t3); } .points span::before { content: "·"; margin: 0 7px 0 1px; color: var(--t3); }
-:root[data-theme-now="light"] .points li { background: rgba(0, 0, 0, .02); }
-@media (max-width: 600px) { .points span { display: none; } }
-/* Punkterne som én kapsel (Marcus 4. nov: "adskil os fra Cadrage"): bygget som appens fanebjælke, tynde skillestreger, glas, og
-   det første punkt (hele planen) fremhævet; de praktiske ting dæmpet efter det */
-.points ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 0; width: fit-content; max-width: 100%; margin: 0 auto; padding: 4px; border-top: 0;
-  border: 1px solid rgba(255, 255, 255, .1); border-radius: 999px; background: linear-gradient(180deg, rgba(255, 255, 255, .04), rgba(255, 255, 255, .01)); box-shadow: 0 1px 0 rgba(255, 255, 255, .06) inset; }
-.points li { border: 0; background: none; border-radius: 999px; padding: 8px 16px 8px 13px; position: relative; }
-.points li + li::before { content: ""; position: absolute; left: 0; top: 30%; bottom: 30%; border-left: 1px solid rgba(255, 255, 255, .1); }
-.points li:first-child { background: rgba(255, 255, 255, .07); box-shadow: 0 0 0 1px rgba(255, 255, 255, .08) inset; }
-.points li:first-child + li::before { display: none; }
-.points li:not(:first-child) b { font-weight: 500; color: var(--t2); }
-.points li:not(:first-child) svg { stroke: var(--t2); }
-:root[data-theme-now="light"] .points ul { border-color: rgba(0, 0, 0, .1); background: rgba(0, 0, 0, .02); }
-:root[data-theme-now="light"] .points li:first-child { background: rgba(0, 0, 0, .05); }
-:root[data-theme-now="light"] .points li + li::before { border-color: rgba(0, 0, 0, .1); }
-@media (max-width: 700px) { .points ul { border-radius: 18px; } .points li + li::before { display: none; } .points li { padding: 7px 12px; } }
 .hero h1 { max-width: none; } /* ny overskrift med fast linjeskift (Marcus 4. nov) */
 @media (min-width: 980px) { .hero-in { grid-template-columns: minmax(0, 4.8fr) minmax(0, 7.2fr); gap: 40px; } .hero h1 { font-size: clamp(38px, 3.3vw, 50px) !important; } }
 /* Overskriften lidt mindre (Marcus 4. nov), så begge linjer står på én linje hver */
 @media (min-width: 980px) { .hero h1 { font-size: clamp(32px, 2.75vw, 42px) !important; } }
-/* Punkterne i stil E (Marcus 4. nov): ikoner i små felter som appens værktøjsknapper, navn og én linje; Lær med Gaff og Dit, offline */
-.points ul { display: flex; justify-content: center; gap: 28px 56px; width: auto; padding: 24px 0 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
-.points li { display: grid; justify-items: center; gap: 8px; width: 230px; padding: 0; text-align: center; background: none !important; box-shadow: none !important; border-radius: 0; }
-.points li + li::before { display: none; }
-.points li i { width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; border: 1px solid var(--hair2); background: rgba(255, 255, 255, .03); }
-.points li:first-child i { background: rgba(255, 255, 255, .09); border-color: rgba(255, 255, 255, .2); }
-.points li svg, .points li:not(:first-child) svg { width: 21px; height: 21px; stroke: var(--t1); }
-.points li b, .points li:not(:first-child) b { font: 600 14.5px/1.3 var(--body); color: var(--t1); }
-.points li span { display: block; font-size: 13px; color: var(--t3); line-height: 1.4; } .points li span::before { content: none; }
-:root[data-theme-now="light"] .points li i { background: rgba(0, 0, 0, .03); } :root[data-theme-now="light"] .points li:first-child i { background: rgba(0, 0, 0, .07); }
-@media (max-width: 700px) { .points ul { gap: 22px; } .points li { width: 150px; } .points li span { display: block; } }
 /* Overskriften altid på to linjer (Marcus 4. nov): størrelsen følger tekstspaltens bredde, og hver linje brydes aldrig.
    Anden linje i kursiv og en anelse lysere grå, så "før call" står som et svar. */
 @media (min-width: 600px) {
@@ -1321,28 +1242,18 @@ main h2 { font-size: clamp(28px, 4.2vw, 40px) !important; }
 }
 .hero h1 em { font-style: italic; font-weight: inherit; color: var(--t2); letter-spacing: -.035em; }
 .hero-txt { container-type: inline-size; } .hero h1 { font-size: clamp(24px, 7.4cqw, 46px) !important; white-space: nowrap; } /* også på telefon */
-/* Første skærm (Marcus 4. nov): heroen og punkterne fylder hele skærmen, så trinene ("Find the frame") først kommer, når man ruller */
+/* Første skærm (Marcus 4. nov): heroen fylder hele skærmen, så trinene ("Find the frame") først kommer, når man ruller */
 @media (min-width: 980px) and (min-height: 640px) {
-  .hero { min-height: calc(100svh - 170px); display: flex; flex-direction: column; justify-content: center; padding-top: 96px !important; padding-bottom: 8px !important; }
-  .points { min-height: 170px; display: flex; flex-direction: column; justify-content: flex-start; padding-top: 18px !important; }
+  .hero { min-height: calc(100svh - 40px); display: flex; flex-direction: column; justify-content: center; padding-top: 96px !important; padding-bottom: 56px !important; }
 }
-@media (min-width: 980px) { .points ul { gap: 28px 24px; } .points li { width: 220px; } }
-/* Punkterne lidt højere op (Marcus 4. nov): heroen er lavere, og luften under punkterne holder trinene under skærmkanten */
-@media (min-width: 980px) and (min-height: 640px) { .hero { min-height: calc(100svh - 250px); } .points { min-height: 250px; padding-top: 4px !important; } }
-@media (min-width: 980px) { .points ul { gap: 28px 16px; } .points li { width: 205px; } } /* fem punkter på én række (Marcus 4. nov) */
-:root[data-theme-now="light"] .points ul { background: none; border: 0; } /* ingen grå kasse bag punkterne i lyst tema */
-@media (min-width: 980px) and (max-width: 1150px) and (min-height: 640px) { .hero { min-height: calc(100svh - 330px); } .points { min-height: 330px; } } /* to rækker punkter ved ca. 1024 px */
 /* Overskriften, variant 2 (Marcus 4. nov): anden linje uden kursiv, bare dæmpet grå */
 .hero h1 em { font-style: normal; color: var(--t3); letter-spacing: inherit; }
 /* Månedligt (Marcus 4. nov: "ser lidt sjov ud"): samme streg og mærkat som Gratis, så de fire priser står som én familie */
 .plan:not(.hot):not(.free) { border-top-color: transparent; }
 .plan:not(.hot):not(.free)::before { content: ""; position: absolute; left: 0; right: 0; top: -1px; height: 1.5px; background: var(--t2); opacity: .7; }
-.plan:not(.hot):not(.free) .badge { color: var(--t1); border-color: var(--t2); }
-/* Tilbuddet over priserne (Marcus 4. nov, roligt siden 17. dec): én linje ren tekst ud for overskriften. Kun "Limited time" og
-   dagene, der er tilbage, er fremhævet */
-.offer { margin: 0 0 40px; color: var(--t2); font: 500 14.5px/1.5 var(--body); }
+/* Tilbuddet over priserne (Marcus 4. nov, roligt siden 17. dec): én linje ren tekst ud for overskriften */
+.offer { margin: 0 0 40px; color: var(--fp); font: 500 14.5px/1.5 var(--body); }
 .found .head:has(+ .offer:not([hidden])) { margin-bottom: 18px; } /* linjen hører til overskriften; skjules den efter 31. dec, er luften som før */
-.offer-tag { margin-right: 12px; color: var(--fp); }
 .offer b { color: var(--t1); font-weight: 600; white-space: nowrap; }
 .plan.hot::before { border-color: var(--fp); border-width: 1px 0; opacity: .75; }
 
@@ -1366,13 +1277,12 @@ main h2 { font-size: clamp(28px, 4.2vw, 40px) !important; }
   /* Trinfanerne: fem lige brede faner over demoen, tal og et kort navn under, så man kan se, hvad der kommer */
   .deck-on .rail { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 0; border-top: 1px solid var(--hair2); }
   .deck-on .rail a { flex-direction: column; align-items: center; justify-content: center; gap: 5px; min-height: 52px; padding: 10px 0 4px; font: 500 11px/1.1 var(--body); letter-spacing: 0; white-space: nowrap; }
-  .deck-on .rail a svg { display: none; }
   .deck-on .rail a .num { font-size: 12px; }
   .deck-on .rail a[aria-current]::after { left: 14%; right: 14%; }
   /* Prikkerne ved Næste: rigtige trykflader */
   .deck-dot { width: 26px; height: 44px; }
-  /* Tilbuddet: "Limited time", datoen og nedtællingen på hver sin linje, så intet knækker midt i datoen */
-  .offer { margin-bottom: 28px; } .offer .until-sep { display: none; } .offer-tag, .offer b { display: block; }
+  /* Tilbuddet: nedtællingen på sin egen linje, så intet knækker midt i datoen */
+  .offer { margin-bottom: 28px; } .offer .until-sep { display: none; } .offer b { display: block; }
   /* Bunden: centreret og luftig */
   .foot .wrap { justify-content: center; text-align: center; row-gap: 14px; }
   .foot nav { justify-content: center; margin-left: 0; gap: 6px 18px; }
