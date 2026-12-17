@@ -5,8 +5,7 @@
 .lp h1, .lp h2, .doc.guide h1 { font-family: "Geist", var(--display); font-weight: 600; letter-spacing: -.035em; line-height: 1.06; }
 .lp h1 { font-size: clamp(36px, 6.2vw, 56px); margin: 0 0 18px; max-width: 14ch; }
 .lp h2 { font-size: clamp(26px, 3.6vw, 36px); margin: 0 0 12px; }
-.lp .eyebrow { display: inline-flex; align-items: center; gap: 8px; margin: 0 0 18px; color: var(--t3); font: 500 13.5px "Geist", var(--body); letter-spacing: .02em; }
-.lp .eyebrow i { width: 7px; height: 7px; border-radius: 50%; background: var(--light); box-shadow: 0 0 10px var(--light); }
+.lp .eyebrow { margin: 0 0 18px; color: var(--t3); font: 500 13.5px "Geist", var(--body); letter-spacing: .02em; }
 .lp .lead { font-size: clamp(17px, 2vw, 19px); color: var(--t2); margin: 0 0 26px; max-width: 34em; }
 .lp p { color: var(--t2); }
 .lp b, .lp strong { color: var(--t1); font-weight: 600; }
