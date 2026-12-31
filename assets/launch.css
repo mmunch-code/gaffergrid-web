@@ -848,10 +848,10 @@ main h2 { font-size: clamp(28px, 4.2vw, 40px) !important; }
 .plan-pts { list-style: none; margin: 14px 0 0; padding: 0; display: grid; gap: 8px; font-size: 13.5px; color: var(--t1); }
 .plan-pts li { position: relative; padding-left: 22px; line-height: 1.4; }
 .plan-pts li::before { content: ""; position: absolute; left: 2px; top: 5px; width: 10px; height: 6px; border-left: 1.6px solid var(--t2); border-bottom: 1.6px solid var(--t2); transform: rotate(-45deg); }
-/* Pro-listen står én gang under de tre priser og følger deres spalter (17. dec) */
-.pro-pts { padding: 4px 0 22px; } .pro-pts h3 { margin: 0; font: 500 14px/1.5 var(--body); color: var(--t2); }
-@media (min-width: 700px) { .pro-pts { grid-column: 1 / -1; } .pro-pts .plan-pts { grid-template-columns: repeat(3, 1fr); gap: 8px 28px; } }
-@media (min-width: 980px) { .plans { grid-template-rows: auto 1fr; } .plan.free { grid-row: 1 / span 2; } .pro-pts { grid-column: 2 / -1; padding-top: 10px; } }
+/* Pro-listen står samlet under én linje på tværs af de tre priser, så ingen fordel ligner noget, der hører til én pris (Marcus 31. dec) */
+.pro-pts { padding: 16px 0 22px; border-top: 1px solid var(--hair2); } .pro-pts h3 { margin: 0; font: 600 15px/1.5 var(--body); color: var(--t1); }
+@media (min-width: 700px) { .pro-pts { grid-column: 1 / -1; } }
+@media (min-width: 980px) { .plans { grid-template-rows: auto 1fr; } .plan.free { grid-row: 1 / span 2; } .pro-pts { grid-column: 2 / -1; } }
 .plan.free::before { content: ""; position: absolute; left: 0; right: 0; top: -1px; height: 1.5px; background: var(--t2); opacity: .7; }
 
 .lit-k { margin-top: 6px; }
