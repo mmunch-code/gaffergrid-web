@@ -15,7 +15,7 @@ Key facts about GafferGrid 1.0:
 - Scene overview, locations and a focus guide.
 - A guided tour and a glossary of set terms, with tips from Gaff, the app's gaffer.
 - Works fully offline. No account, no tracking.
-- Pricing: free: every tool in one project with one location and one scene, the full power calculator, and PDFs with a small watermark; GafferGrid Pro (6.99 USD a month, 59.99 USD a year, or 179.99 USD for life; founding introductory prices from launch until 31 December 2026: 44.99 USD for the first year for new subscribers, or 129.99 USD for life) for unlimited projects, locations and scenes, clean PDFs, and your own lamps, cameras, stands, frames and distros. Export as file and Export all projects are free.
+- Pricing: free: every tool in one project with one location and one scene, the full power calculator, and PDFs with a small watermark; GafferGrid Pro (6.99 USD a month, 59.99 USD a year, or 179.99 USD for life) for unlimited projects, locations and scenes, clean PDFs, and your own lamps, cameras, stands, frames and distros. Export as file and Export all projects are free.
 - The power calculation is a planning tool, not an approval; a qualified person (gaffer or electrician) must approve the distribution on site under local regulations.
 
 ## Also known as
